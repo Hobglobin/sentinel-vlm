@@ -33,14 +33,42 @@ This report covers data preparation, baselines B0 and B1, and the main model (St
 
 The model passes 49 DOFA tokens per scene through a two-layer MLP into SmolLM2-1.7B; only the projector and the language model are trained.
 
-```
-Sentinel-1 (VV, VH) + Sentinel-2 (13 bands) = 15 channels, 256 px -> resized to 224 px
-  -> DOFA ViT-B/16, frozen (wavelength-conditioned patch embedding)   196 x 768 tokens
-  -> 2 x 2 average merge                                               49 x 768 tokens (cached once to disk)
-  -> MLP projector: LayerNorm, 768 -> 2048, GELU, 2048 -> 2048          trained (5.8M parameters)
-  -> [ms_start] 49 image tokens [ms_end] + question text
-  -> SmolLM2-1.7B (LlamaForCausalLM, from SmolVLM2-2.2B-Instruct)      trained
-  -> answer text
+```text
++--------------------------------------------------------------+
+|  Sentinel-1 (VV, VH)  +  Sentinel-2 (13 bands)               |
+|  15 channels, 256 x 256 px                                   |
++--------------------------------------------------------------+
+                                |  per-band standardisation, resize to 224 px
+                                v
++--------------------------------------------------------------+
+|  DOFA ViT-B/16                                     [frozen]  |
+|  wavelength-conditioned patch embedding                      |
++--------------------------------------------------------------+
+                                |  196 x 768 tokens
+                                v
++--------------------------------------------------------------+
+|  2 x 2 average merge                  [cached once to disk]  |
++--------------------------------------------------------------+
+                                |  49 x 768 tokens
+                                v
++--------------------------------------------------------------+
+|  MLP projector                       [trained, 5.8M params]  |
+|  LayerNorm -> 768 to 2048 -> GELU -> 2048 to 2048            |
++--------------------------------------------------------------+
+                                |  49 x 2048 image embeddings
+                                v
++--------------------------------------------------------------+
+|  [ms_start] 49 image embeddings [ms_end]  +  question text   |
++--------------------------------------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+|  SmolLM2-1.7B                          [trained in Stage 2]  |
+|  LlamaForCausalLM, from SmolVLM2-2.2B-Instruct               |
++--------------------------------------------------------------+
+                                |
+                                v
+                           answer text
 ```
 
 DOFA is never run during training: its merged tokens are computed once and read from disk, which makes Stage 1 and Stage 2 language-model-only workloads. The projector's output is calibrated at initialisation to the RMS of the text embeddings (0.069), and two learned vectors mark the start and end of the image block, so the vocabulary is unchanged. Swapping in a larger language model only changes the projector's output width, for example 2048 to 4096.

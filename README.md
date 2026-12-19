@@ -29,15 +29,41 @@ Training-label resolution mattered more than any modelling choice. Replacing SEN
 
 ## Architecture
 
-```
-Sentinel-1 VV, VH + Sentinel-2 13 bands (15 channels, 256 px)
-  -> per-band standardisation, resize to 224 px
-  -> DOFA ViT-B/16, frozen (wavelength-conditioned patch embedding), 196 x 768 tokens
-  -> 2 x 2 average merge, 49 x 768 tokens                     (cached once to disk)
-  -> MLP projector: LayerNorm, 768 -> 2048, GELU, 2048 -> 2048  (trained, 5.8M params)
-  -> [start] 49 image embeddings [end] + question
-  -> SmolLM2-1.7B                                              (trained in Stage 2)
-  -> answer
+```text
++--------------------------------------------------------------+
+|  Sentinel-1 (VV, VH)  +  Sentinel-2 (13 bands)               |
+|  15 channels, 256 x 256 px                                   |
++--------------------------------------------------------------+
+                                |  per-band standardisation, resize to 224 px
+                                v
++--------------------------------------------------------------+
+|  DOFA ViT-B/16                                     [frozen]  |
+|  wavelength-conditioned patch embedding                      |
++--------------------------------------------------------------+
+                                |  196 x 768 tokens
+                                v
++--------------------------------------------------------------+
+|  2 x 2 average merge                  [cached once to disk]  |
++--------------------------------------------------------------+
+                                |  49 x 768 tokens
+                                v
++--------------------------------------------------------------+
+|  MLP projector                       [trained, 5.8M params]  |
+|  LayerNorm -> 768 to 2048 -> GELU -> 2048 to 2048            |
++--------------------------------------------------------------+
+                                |  49 x 2048 image embeddings
+                                v
++--------------------------------------------------------------+
+|  [start] 49 image embeddings [end]  +  question text         |
++--------------------------------------------------------------+
+                                |
+                                v
++--------------------------------------------------------------+
+|  SmolLM2-1.7B                          [trained in Stage 2]  |
++--------------------------------------------------------------+
+                                |
+                                v
+                           answer text
 ```
 
 SmolVLM2's own SigLIP image encoder is not used. Training has two stages: Stage 1 trains the projector on captions with the language model frozen; Stage 2 trains the projector and the full language model on captions plus multi-turn question-answer conversations.
