@@ -2,6 +2,8 @@
 
 A static page that shows the model checking plots for forest loss and gain between the end of 2020 and 2025, in the Côte d'Ivoire / Ghana cocoa belt and in Riau / Jambi, Sumatra. Everything is precomputed; the page itself runs no model.
 
+The built page is included in `demo/site/` (36 plots, about 6.5 MB) and hosted as a Hugging Face Space: [sambit9238/sentinel-vlm-demo](https://huggingface.co/spaces/sambit9238/sentinel-vlm-demo). To view it locally: `python -m http.server -d demo/site 8000`, then open http://localhost:8000. The steps below rebuild it from scratch.
+
 Research use only, like the rest of this repository. Verdicts are screening aids, not determinations.
 
 ## Steps
@@ -21,7 +23,8 @@ python demo/select_plots.py --add-regrowth
 # 3. Fetch Sentinel-2 L1C (Earth Search + Google Cloud public bucket) and Sentinel-1 RTC (Planetary Computer)
 python demo/fetch.py
 
-# 4. Run DOFA + the released checkpoint, render images, write demo/site/data.json
+# 4. Run DOFA + the released checkpoint, render images (PNG), write demo/site/data.json
+#    (the committed page uses JPEG copies of the satellite views to keep the repo small)
 python demo/infer.py
 
 # 5. Serve the page

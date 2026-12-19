@@ -217,7 +217,7 @@ function detail(){
   const p = sel; if(!p) return;
   const [t,c] = FLAG[p.flag];
   const r = p.reference;
-  const img = per => view==='ref' ? `img/${p.id}_ref.png` : `img/${p.id}_${per}_${view}.png`;
+  const img = per => view==='ref' ? `img/${p.id}_ref.png` : `img/${p.id}_${per}_${view}.jpg`;
   const capB = view==='ref' ? '<b>ESA WorldCover 2020</b> with Hansen clearing' : `<b>End of 2020</b> · ${esc(span(p.before.s2_dates))} · ${quality(p.before)}`;
   const capA = view==='ref' ? 'Same map; the model never sees it' : `<b>2025</b> · ${esc(span(p.after.s2_dates))} · ${quality(p.after)}`;
   $('#detail').innerHTML = `
@@ -225,7 +225,7 @@ function detail(){
     <div class="views">${VIEWS.map(([k,l])=>`<button class="f" id="v-${k}" data-v="${k}" aria-pressed="${k===view}">${l}</button>`).join('')}</div>
     <div class="pair">
       <figure><img src="${img('before')}" alt="${esc(p.id)} end of 2020, ${view}"><figcaption>${capB}</figcaption></figure>
-      <figure><img src="${view==='ref' ? `img/${p.id}_after_tc.png` : img('after')}" alt="${esc(p.id)} 2025"><figcaption>${view==='ref' ? '<b>2025</b>, true colour for comparison' : capA}</figcaption></figure>
+      <figure><img src="${view==='ref' ? `img/${p.id}_after_tc.jpg` : img('after')}" alt="${esc(p.id)} 2025"><figcaption>${view==='ref' ? '<b>2025</b>, true colour for comparison' : capA}</figcaption></figure>
     </div>
     ${view==='ref' ? `<div class="legend">${[['Tree cover','#006400'],['Shrub','#ffbb22'],['Grass','#ffff4c'],['Cropland','#f096ff'],['Built-up','#fa0000'],['Bare','#b4b4b4'],['Water','#0064c8'],['Wetland','#0096a0'],['Cleared 2018–20','#6e46dc'],['Cleared 2021–24','#e61e3c']].map(([l,col])=>`<span style="--c:${col}">${l}</span>`).join('')}</div>` : ''}
     <div class="verdict">

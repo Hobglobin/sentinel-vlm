@@ -118,7 +118,7 @@ model, tok = load(Path("checkpoints/sentinel-vlm"), SMOLVLM2)
 
 ## Demo: forest change plot check
 
-`demo/` builds a static page that runs the released model on 36 plots in West Africa and Sumatra, comparing the end of 2020 with 2025 to flag possible forest loss or gain, and checks each verdict against ESA WorldCover and Hansen forest-loss maps. See [demo/README.md](demo/README.md).
+`demo/` builds a static page that runs the released model on 36 plots in West Africa and Sumatra, comparing the end of 2020 with 2025 to flag possible forest loss or gain, and checks each verdict against ESA WorldCover and Hansen forest-loss maps. Try it on Hugging Face: [sambit9238/sentinel-vlm-demo](https://huggingface.co/spaces/sambit9238/sentinel-vlm-demo), or open the built page locally (`python -m http.server -d demo/site 8000`). How it's built: [demo/README.md](demo/README.md).
 
 ## Repository layout
 

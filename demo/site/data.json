@@ -1,0 +1,4507 @@
+{
+ "plots": [
+  {
+   "id": "su-fo-21",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "forest",
+   "lat": -0.12,
+   "lon": 100.8,
+   "reference": {
+    "wc2020_forest": 0.9973,
+    "hansen_loss_2021_2024": 0.002,
+    "hansen_loss_2018_2020": 0.0025,
+    "wc2020_fractions": {
+     "Forest": 0.9973,
+     "Shrubland": 0.0,
+     "Grassland": 0.0027,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.01,
+     "Grassland": 0.095,
+     "Wetland": 0.009,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.001,
+     0.999
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "A landscape mainly covered by forest, around 95% of the image. The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-06-07",
+     "2020-08-16",
+     "2020-05-18",
+     "2020-09-15",
+     "2020-07-12",
+     "2020-08-31"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.0,
+    "aot": 0.088,
+    "clear": 0.894
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.004,
+     "Grassland": 0.107,
+     "Wetland": 0.012,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "A landscape mainly covered by forest, around 95% of the image. The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-10-04",
+     "2025-08-20",
+     "2025-08-12",
+     "2025-06-21",
+     "2025-07-01",
+     "2025-05-24"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.132,
+    "clear": 0.769
+   },
+   "forest_drop": 0.0,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "su-fo-22",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "forest",
+   "lat": 0.92,
+   "lon": 101.12,
+   "reference": {
+    "wc2020_forest": 0.9967,
+    "hansen_loss_2021_2024": 0.0004,
+    "hansen_loss_2018_2020": 0.0043,
+    "wc2020_fractions": {
+     "Forest": 0.9967,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0021,
+     "Barren land": 0.0012,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.997,
+     "Shrubland": 0.016,
+     "Grassland": 0.867,
+     "Wetland": 0.002,
+     "Cropland": 0.011,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.006,
+     "Shrubland": 0.0,
+     "Grassland": 0.888,
+     "Wetland": 0.0,
+     "Cropland": 0.106,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.04,
+     0.034,
+     0.47,
+     0.415,
+     0.04
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.48,
+    "caption": "A landscape mainly covered by grassland, around 50% of the image. It also contains forest (50%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-07-02",
+     "2020-10-30",
+     "2020-08-21",
+     "2020-06-27",
+     "2020-05-08",
+     "2020-09-15"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.001,
+    "aot": 0.194,
+    "clear": 0.82
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.001,
+     "Grassland": 0.011,
+     "Wetland": 0.001,
+     "Cropland": 0.053,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.974,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.026,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.001,
+     0.999
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "A landscape mainly covered by forest, around 100% of the image. The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-05-24",
+     "2025-08-12",
+     "2025-07-16",
+     "2025-06-01",
+     "2025-10-31",
+     "2025-07-06"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.126,
+    "clear": 0.991
+   },
+   "forest_drop": -0.395,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at over 75%. That is a rise of about 40 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering."
+  },
+  {
+   "id": "su-fo-23",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "forest",
+   "lat": 1.4,
+   "lon": 102.0,
+   "reference": {
+    "wc2020_forest": 0.9999,
+    "hansen_loss_2021_2024": 0.0012,
+    "hansen_loss_2018_2020": 0.0074,
+    "wc2020_fractions": {
+     "Forest": 0.9999,
+     "Shrubland": 0.0,
+     "Grassland": 0.0001,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.731,
+     "Grassland": 0.679,
+     "Wetland": 0.165,
+     "Cropland": 0.004,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.029,
+     0.971
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.868,
+    "caption": "A landscape mainly covered by forest, around 90% of the image. Smaller parts are grassland (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-08-06",
+     "2020-07-02",
+     "2020-08-18",
+     "2020-08-21",
+     "2020-09-22",
+     "2020-08-28"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-15",
+     "2020-08-03",
+     "2020-06-23"
+    ],
+    "cloud": 0.0,
+    "aot": 0.183,
+    "clear": 0.962
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.469,
+     "Grassland": 0.5,
+     "Wetland": 0.02,
+     "Cropland": 0.004,
+     "Built-up": 0.0,
+     "Barren land": 0.007,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.996,
+     "Shrubland": 0.002,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.0,
+     0.04,
+     0.959
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.864,
+    "caption": "A landscape mainly covered by forest, around 95% of the image. The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-08-25",
+     "2025-09-06",
+     "2025-08-12",
+     "2025-07-18",
+     "2025-08-29",
+     "2025-10-26"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-18",
+     "2025-08-08",
+     "2025-06-26"
+    ],
+    "cloud": 0.0,
+    "aot": 0.151,
+    "clear": 0.964
+   },
+   "forest_drop": 0.004,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "su-fo-24",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "forest",
+   "lat": -1.08,
+   "lon": 103.2,
+   "reference": {
+    "wc2020_forest": 0.9882,
+    "hansen_loss_2021_2024": 0.0063,
+    "hansen_loss_2018_2020": 0.0173,
+    "wc2020_fractions": {
+     "Forest": 0.9882,
+     "Shrubland": 0.0002,
+     "Grassland": 0.003,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0087,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.852,
+     "Grassland": 0.915,
+     "Wetland": 0.011,
+     "Cropland": 0.029,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.998,
+     "Shrubland": 0.001,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.013,
+     0.006,
+     0.14,
+     0.71,
+     0.131
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.613,
+    "caption": "A landscape mainly covered by forest, around 65% of the image. It also contains cropland (20%) and grassland (15%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-05-10",
+     "2020-06-09",
+     "2020-08-13",
+     "2020-08-28",
+     "2020-10-27",
+     "2020-06-14"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.0,
+    "aot": 0.17,
+    "clear": 0.846
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.165,
+     "Grassland": 0.99,
+     "Wetland": 0.0,
+     "Cropland": 0.755,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.988,
+     "Shrubland": 0.0,
+     "Grassland": 0.003,
+     "Wetland": 0.0,
+     "Cropland": 0.009,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.006,
+     0.001,
+     0.152,
+     0.773,
+     0.067
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.6,
+    "caption": "A landscape mainly covered by forest, around 60% of the image. It also contains cropland (25%) and grassland (15%). The spectral data indicate dense, healthy vegetation (mean NDVI 0.66).",
+    "s2_dates": [
+     "2025-05-01",
+     "2025-06-13",
+     "2025-07-08",
+     "2025-08-27",
+     "2025-06-30",
+     "2025-07-20"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.0,
+    "aot": 0.163,
+    "clear": 0.678
+   },
+   "forest_drop": 0.013,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 50-75%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: cropland."
+  },
+  {
+   "id": "su-fo-25",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "forest",
+   "lat": -0.52,
+   "lon": 101.2,
+   "reference": {
+    "wc2020_forest": 0.9997,
+    "hansen_loss_2021_2024": 0.0019,
+    "hansen_loss_2018_2020": 0.0021,
+    "wc2020_fractions": {
+     "Forest": 0.9997,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0003,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.002,
+     "Grassland": 0.531,
+     "Wetland": 0.095,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.997,
+     "Shrubland": 0.0,
+     "Grassland": 0.002,
+     "Wetland": 0.001,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.014,
+     0.986
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.871,
+    "caption": "A landscape mainly covered by forest, around 90% of the image. Smaller parts are grassland (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-06-07",
+     "2020-07-17",
+     "2020-08-21",
+     "2020-08-16",
+     "2020-10-05",
+     "2020-06-17"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.002,
+    "aot": 0.123,
+    "clear": 0.704
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.107,
+     "Wetland": 0.085,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.002
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "Forest makes up about 100% of this tile. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2025-08-12",
+     "2025-07-06",
+     "2025-06-21",
+     "2025-08-20",
+     "2025-10-04",
+     "2025-07-21"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.081,
+    "clear": 0.982
+   },
+   "forest_drop": -0.004,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "su-lo-15",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": 0.76,
+   "lon": 100.88,
+   "reference": {
+    "wc2020_forest": 0.9899,
+    "hansen_loss_2021_2024": 0.6104,
+    "hansen_loss_2018_2020": 0.0016,
+    "wc2020_fractions": {
+     "Forest": 0.9899,
+     "Shrubland": 0.0,
+     "Grassland": 0.0002,
+     "Wetland": 0.0001,
+     "Cropland": 0.0013,
+     "Built-up": 0.0057,
+     "Barren land": 0.0027,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.014,
+     "Grassland": 0.562,
+     "Wetland": 0.011,
+     "Cropland": 0.042,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.994,
+     "Shrubland": 0.0,
+     "Grassland": 0.002,
+     "Wetland": 0.0,
+     "Cropland": 0.004,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.02,
+     0.142,
+     0.234,
+     0.34,
+     0.264
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.557,
+    "caption": "This scene is dominated by forest (about 55%). Smaller parts are cropland (40%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-07-02",
+     "2020-06-07",
+     "2020-06-02",
+     "2020-07-12",
+     "2020-07-17",
+     "2020-09-15"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.006,
+    "aot": 0.093,
+    "clear": 0.631
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.378,
+     "Grassland": 0.993,
+     "Wetland": 0.0,
+     "Cropland": 0.755,
+     "Built-up": 0.0,
+     "Barren land": 0.004,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.06,
+     "Shrubland": 0.001,
+     "Grassland": 0.05,
+     "Wetland": 0.0,
+     "Cropland": 0.889,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.014,
+     0.033,
+     0.354,
+     0.584,
+     0.016
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.518,
+    "caption": "A landscape mainly covered by cropland, around 50% of the image. It also contains forest (30%) and grassland (20%). The spectral data indicate dense, healthy vegetation (mean NDVI 0.67).",
+    "s2_dates": [
+     "2025-10-31",
+     "2025-08-25",
+     "2025-05-24",
+     "2025-07-06",
+     "2025-08-12",
+     "2025-08-30"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.087,
+    "clear": 0.995
+   },
+   "forest_drop": 0.039,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 50-75%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: cropland."
+  },
+  {
+   "id": "su-lo-16",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": -1.48,
+   "lon": 101.68,
+   "reference": {
+    "wc2020_forest": 0.9836,
+    "hansen_loss_2021_2024": 0.6105,
+    "hansen_loss_2018_2020": 0.1421,
+    "wc2020_fractions": {
+     "Forest": 0.9836,
+     "Shrubland": 0.0,
+     "Grassland": 0.005,
+     "Wetland": 0.0,
+     "Cropland": 0.0108,
+     "Built-up": 0.0004,
+     "Barren land": 0.0001,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.182,
+     "Grassland": 0.223,
+     "Wetland": 0.014,
+     "Cropland": 0.002,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.005,
+     0.995
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.874,
+    "caption": "A landscape mainly covered by forest, around 100% of the image. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-08-08",
+     "2020-06-14",
+     "2020-05-25",
+     "2020-08-23",
+     "2020-10-02",
+     "2020-08-28"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.0,
+    "aot": 0.134,
+    "clear": 0.964
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.033,
+     "Grassland": 0.593,
+     "Wetland": 0.014,
+     "Cropland": 0.003,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.013,
+     0.987
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.872,
+    "caption": "Most of the area is forest, roughly 95% of the patch. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2025-07-18",
+     "2025-07-28",
+     "2025-05-01",
+     "2025-08-29",
+     "2025-05-24",
+     "2025-05-21"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.142,
+    "clear": 0.894
+   },
+   "forest_drop": 0.002,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: grassland."
+  },
+  {
+   "id": "su-lo-17",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": 0.52,
+   "lon": 101.04,
+   "reference": {
+    "wc2020_forest": 0.9971,
+    "hansen_loss_2021_2024": 0.584,
+    "hansen_loss_2018_2020": 0.0245,
+    "wc2020_fractions": {
+     "Forest": 0.9971,
+     "Shrubland": 0.0,
+     "Grassland": 0.0019,
+     "Wetland": 0.0,
+     "Cropland": 0.0011,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.996,
+     "Shrubland": 0.085,
+     "Grassland": 0.867,
+     "Wetland": 0.016,
+     "Cropland": 0.002,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.849,
+     "Shrubland": 0.001,
+     "Grassland": 0.148,
+     "Wetland": 0.001,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.01,
+     0.001,
+     0.026,
+     0.318,
+     0.645
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.774,
+    "caption": "A landscape mainly covered by forest, around 50% of the image. There is also grassland (50%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-08-16",
+     "2020-07-02",
+     "2020-09-15",
+     "2020-06-07",
+     "2020-08-21",
+     "2020-07-12"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.0,
+    "aot": 0.109,
+    "clear": 0.799
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.991,
+     "Shrubland": 0.622,
+     "Grassland": 1.0,
+     "Wetland": 0.001,
+     "Cropland": 0.037,
+     "Built-up": 0.0,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.002,
+     "Shrubland": 0.0,
+     "Grassland": 0.981,
+     "Wetland": 0.0,
+     "Cropland": 0.017,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.032,
+     0.067,
+     0.387,
+     0.496,
+     0.017
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.485,
+    "caption": "A landscape mainly covered by grassland, around 70% of the image. It also contains forest (30%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-10-31",
+     "2025-07-16",
+     "2025-08-12",
+     "2025-09-14",
+     "2025-07-06",
+     "2025-08-30"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.1,
+    "clear": 0.905
+   },
+   "forest_drop": 0.289,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 50-75%. That is a drop of about 29 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: shrubland."
+  },
+  {
+   "id": "su-lo-18",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": 0.52,
+   "lon": 101.68,
+   "reference": {
+    "wc2020_forest": 0.9999,
+    "hansen_loss_2021_2024": 0.5322,
+    "hansen_loss_2018_2020": 0.0,
+    "wc2020_fractions": {
+     "Forest": 0.9999,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0001,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.107,
+     "Wetland": 0.023,
+     "Cropland": 0.023,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.001,
+     0.201,
+     0.797
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.823,
+    "caption": "Forest makes up about 90% of this tile. There is also grassland (10%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-06-07",
+     "2020-05-28",
+     "2020-08-16",
+     "2020-07-02",
+     "2020-08-06",
+     "2020-10-05"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.004,
+    "aot": 0.147,
+    "clear": 0.591
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.997,
+     "Shrubland": 0.622,
+     "Grassland": 0.967,
+     "Wetland": 0.0,
+     "Cropland": 0.5,
+     "Built-up": 0.0,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.048,
+     "Shrubland": 0.001,
+     "Grassland": 0.042,
+     "Wetland": 0.0,
+     "Cropland": 0.909,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.003,
+     0.007,
+     0.171,
+     0.597,
+     0.222
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.633,
+    "caption": "A landscape mainly covered by cropland, around 50% of the image. There is also grassland (30%) and forest (20%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-10-31",
+     "2025-08-25",
+     "2025-07-16",
+     "2025-05-22",
+     "2025-07-06",
+     "2025-06-26"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.099,
+    "clear": 0.926
+   },
+   "forest_drop": 0.19,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 50-75%. That is a drop of about 19 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: shrubland, grassland, cropland."
+  },
+  {
+   "id": "su-lo-19",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": -1.64,
+   "lon": 101.68,
+   "reference": {
+    "wc2020_forest": 0.9915,
+    "hansen_loss_2021_2024": 0.4334,
+    "hansen_loss_2018_2020": 0.0075,
+    "wc2020_fractions": {
+     "Forest": 0.9915,
+     "Shrubland": 0.0,
+     "Grassland": 0.0036,
+     "Wetland": 0.0,
+     "Cropland": 0.0039,
+     "Built-up": 0.0,
+     "Barren land": 0.0009,
+     "Water": 0.0002
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.002,
+     "Grassland": 0.011,
+     "Wetland": 0.01,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "Forest makes up about 95% of this tile. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-06-14",
+     "2020-06-29",
+     "2020-07-29",
+     "2020-06-04",
+     "2020-10-07",
+     "2020-09-02"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.01,
+    "aot": 0.172,
+    "clear": 0.946
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.011,
+     "Grassland": 0.967,
+     "Wetland": 0.002,
+     "Cropland": 0.06,
+     "Built-up": 0.165,
+     "Barren land": 0.06,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.962,
+     "Shrubland": 0.0,
+     "Grassland": 0.035,
+     "Wetland": 0.0,
+     "Cropland": 0.003,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.004,
+     0.008,
+     0.129,
+     0.74,
+     0.119
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.616,
+    "caption": "A landscape mainly covered by forest, around 60% of the image. There is also grassland (35%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2025-09-18",
+     "2025-07-28",
+     "2025-05-01",
+     "2025-05-09",
+     "2025-05-19",
+     "2025-05-21"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.006,
+    "aot": 0.153,
+    "clear": 0.884
+   },
+   "forest_drop": 0.259,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 50-75%. That is a drop of about 26 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: grassland."
+  },
+  {
+   "id": "su-lo-20",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "loss",
+   "lat": 0.04,
+   "lon": 102.0,
+   "reference": {
+    "wc2020_forest": 0.9681,
+    "hansen_loss_2021_2024": 0.429,
+    "hansen_loss_2018_2020": 0.0145,
+    "wc2020_fractions": {
+     "Forest": 0.9681,
+     "Shrubland": 0.0,
+     "Grassland": 0.0199,
+     "Wetland": 0.0,
+     "Cropland": 0.0027,
+     "Built-up": 0.0053,
+     "Barren land": 0.004,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.026,
+     "Grassland": 0.997,
+     "Wetland": 0.004,
+     "Cropland": 0.068,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.9,
+     "Shrubland": 0.0,
+     "Grassland": 0.065,
+     "Wetland": 0.0,
+     "Cropland": 0.035,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.013,
+     0.029,
+     0.449,
+     0.449,
+     0.059
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.507,
+    "caption": "Most of the area is forest, roughly 50% of the patch. There is also cropland (30%) and grassland (20%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-10-17",
+     "2020-08-28",
+     "2020-05-30",
+     "2020-10-27",
+     "2020-09-17",
+     "2020-05-05"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.001,
+    "aot": 0.162,
+    "clear": 0.803
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.998,
+     "Shrubland": 0.438,
+     "Grassland": 1.0,
+     "Wetland": 0.001,
+     "Cropland": 0.5,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.025,
+     "Shrubland": 0.0,
+     "Grassland": 0.934,
+     "Wetland": 0.0,
+     "Cropland": 0.041,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.01,
+     0.127,
+     0.504,
+     0.347,
+     0.012
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.439,
+    "caption": "Most of the area is grassland, roughly 65% of the patch. Smaller parts are forest (30%) and cropland (5%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-08-12",
+     "2025-07-18",
+     "2025-05-01",
+     "2025-10-26",
+     "2025-08-09",
+     "2025-05-19"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.188,
+    "clear": 0.976
+   },
+   "forest_drop": 0.068,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 25-50%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: cropland."
+  },
+  {
+   "id": "su-no-26",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "nonforest",
+   "lat": -0.28,
+   "lon": 103.36,
+   "reference": {
+    "wc2020_forest": 0.0,
+    "hansen_loss_2021_2024": 0.0,
+    "hansen_loss_2018_2020": 0.0007,
+    "wc2020_fractions": {
+     "Forest": 0.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.9714,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0286
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.001,
+     "Grassland": 0.531,
+     "Wetland": 0.915,
+     "Cropland": 0.011,
+     "Built-up": 0.003,
+     "Barren land": 0.0,
+     "Water": 0.023
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.001,
+     0.017,
+     0.982
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.87,
+    "caption": "This scene is dominated by forest (about 95%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-08-28",
+     "2020-05-05",
+     "2020-06-09"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.101,
+    "aot": 0.163,
+    "clear": 0.628
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.006,
+     "Grassland": 0.042,
+     "Wetland": 0.294,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.294
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "Forest makes up about 95% of this tile. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2025-06-30",
+     "2025-05-01",
+     "2025-10-16",
+     "2025-05-19",
+     "2025-09-18",
+     "2025-07-28"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.044,
+    "aot": 0.145,
+    "clear": 0.662
+   },
+   "forest_drop": -0.005,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot. Some pixels were cloudy in every optical scene (10%), so radar carries more weight there."
+  },
+  {
+   "id": "su-no-27",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "nonforest",
+   "lat": -0.68,
+   "lon": 103.36,
+   "reference": {
+    "wc2020_forest": 0.09,
+    "hansen_loss_2021_2024": 0.0016,
+    "hansen_loss_2018_2020": 0.0001,
+    "wc2020_fractions": {
+     "Forest": 0.09,
+     "Shrubland": 0.052,
+     "Grassland": 0.0066,
+     "Wetland": 0.7727,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0491,
+     "Water": 0.0295
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.245,
+     "Grassland": 0.755,
+     "Wetland": 0.593,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.005,
+     "Water": 0.651
+    },
+    "dominant": {
+     "Forest": 0.999,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.003,
+     0.064,
+     0.933
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.857,
+    "caption": "A landscape mainly covered by forest, around 70% of the image. Smaller parts are wetland (25%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-10-27",
+     "2020-05-10",
+     "2020-08-28",
+     "2020-06-09",
+     "2020-06-29",
+     "2020-08-23"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.03,
+    "aot": 0.18,
+    "clear": 0.701
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.731,
+     "Grassland": 0.963,
+     "Wetland": 0.469,
+     "Cropland": 0.012,
+     "Built-up": 0.0,
+     "Barren land": 0.068,
+     "Water": 0.731
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.002,
+     0.001,
+     0.056,
+     0.093,
+     0.848
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.821,
+    "caption": "Most of the area is forest, roughly 90% of the patch. There is also water (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-06-30",
+     "2025-05-19",
+     "2025-07-20",
+     "2025-05-01",
+     "2025-07-08",
+     "2025-07-18"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.0,
+    "aot": 0.16,
+    "clear": 0.893
+   },
+   "forest_drop": 0.036,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: shrubland. Some pixels were cloudy in every optical scene (3%), so radar carries more weight there."
+  },
+  {
+   "id": "su-no-28",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "nonforest",
+   "lat": -0.52,
+   "lon": 103.36,
+   "reference": {
+    "wc2020_forest": 0.0048,
+    "hansen_loss_2021_2024": 0.0077,
+    "hansen_loss_2018_2020": 0.0202,
+    "wc2020_fractions": {
+     "Forest": 0.0048,
+     "Shrubland": 0.001,
+     "Grassland": 0.0066,
+     "Wetland": 0.9868,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0008
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.378,
+     "Grassland": 0.924,
+     "Wetland": 0.881,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.001
+    },
+    "dominant": {
+     "Forest": 0.999,
+     "Shrubland": 0.0,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.005,
+     0.371,
+     0.622
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.779,
+    "caption": "Forest makes up about 70% of this tile. There is also grassland (25%) and shrubland (5%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-05-10",
+     "2020-08-13",
+     "2020-06-29",
+     "2020-05-30",
+     "2020-10-27",
+     "2020-08-28"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.144,
+    "aot": 0.177,
+    "clear": 0.704
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.182,
+     "Grassland": 0.706,
+     "Wetland": 0.755,
+     "Cropland": 0.004,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.01
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.008,
+     0.992
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.873,
+    "caption": "Forest makes up about 90% of this tile. Smaller parts are grassland (5%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-06-30",
+     "2025-07-08",
+     "2025-05-24",
+     "2025-05-19",
+     "2025-05-01",
+     "2025-07-28"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.089,
+    "aot": 0.154,
+    "clear": 0.66
+   },
+   "forest_drop": -0.094,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot. Some pixels were cloudy in every optical scene (14%), so radar carries more weight there."
+  },
+  {
+   "id": "su-no-29",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "nonforest",
+   "lat": 1.32,
+   "lon": 102.0,
+   "reference": {
+    "wc2020_forest": 0.1507,
+    "hansen_loss_2021_2024": 0.0,
+    "hansen_loss_2018_2020": 0.0004,
+    "wc2020_fractions": {
+     "Forest": 0.1507,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.8493,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.798,
+     "Grassland": 0.777,
+     "Wetland": 0.107,
+     "Cropland": 0.004,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.002,
+     0.0,
+     0.001,
+     0.039,
+     0.958
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.864,
+    "caption": "Forest makes up about 100% of this tile. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-08-06",
+     "2020-08-18",
+     "2020-09-17",
+     "2020-06-07",
+     "2020-07-02",
+     "2020-09-22"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-15",
+     "2020-08-03",
+     "2020-06-23"
+    ],
+    "cloud": 0.0,
+    "aot": 0.175,
+    "clear": 0.857
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.076,
+     "Grassland": 0.731,
+     "Wetland": 0.0,
+     "Cropland": 1.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.001
+    },
+    "dominant": {
+     "Forest": 0.119,
+     "Shrubland": 0.001,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.879,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.017,
+     0.16,
+     0.634,
+     0.142,
+     0.047
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.396,
+    "caption": "Most of the area is cropland, roughly 75% of the patch. Smaller parts are forest (20%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-08-25",
+     "2025-10-31",
+     "2025-09-06",
+     "2025-07-11",
+     "2025-07-18",
+     "2025-08-29"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-18",
+     "2025-08-08",
+     "2025-06-26"
+    ],
+    "cloud": 0.0,
+    "aot": 0.162,
+    "clear": 0.981
+   },
+   "forest_drop": 0.468,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 25-50%. That is a drop of about 47 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: cropland."
+  },
+  {
+   "id": "su-re-31",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "regrowth",
+   "lat": 0.36,
+   "lon": 103.2,
+   "reference": {
+    "wc2020_forest": 0.446,
+    "hansen_loss_2021_2024": 0.0197,
+    "hansen_loss_2018_2020": 0.4031,
+    "wc2020_fractions": {
+     "Forest": 0.446,
+     "Shrubland": 0.0581,
+     "Grassland": 0.4792,
+     "Wetland": 0.0,
+     "Cropland": 0.0074,
+     "Built-up": 0.0,
+     "Barren land": 0.0093,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.016,
+     "Grassland": 1.0,
+     "Wetland": 0.438,
+     "Cropland": 0.06,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.73,
+     "Shrubland": 0.0,
+     "Grassland": 0.269,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.04,
+     0.811,
+     0.148
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.651,
+    "caption": "Most of the area is forest, roughly 60% of the patch. There is also grassland (40%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-10-02",
+     "2020-08-13",
+     "2020-05-05",
+     "2020-09-07",
+     "2020-09-17",
+     "2020-10-27"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.0,
+    "aot": 0.123,
+    "clear": 0.803
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 1.0,
+     "Wetland": 0.107,
+     "Cropland": 0.407,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.003,
+     "Shrubland": 0.0,
+     "Grassland": 0.98,
+     "Wetland": 0.0,
+     "Cropland": 0.017,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.003,
+     0.001,
+     0.266,
+     0.722,
+     0.009
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.559,
+    "caption": "A landscape mainly covered by grassland, around 50% of the image. Smaller parts are forest (50%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-08-02",
+     "2025-05-04",
+     "2025-05-19",
+     "2025-10-28",
+     "2025-06-13",
+     "2025-07-18"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.0,
+    "aot": 0.213,
+    "clear": 0.696
+   },
+   "forest_drop": 0.092,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 50-75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "su-re-32",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "regrowth",
+   "lat": -0.6,
+   "lon": 101.6,
+   "reference": {
+    "wc2020_forest": 0.5588,
+    "hansen_loss_2021_2024": 0.0015,
+    "hansen_loss_2018_2020": 0.8716,
+    "wc2020_fractions": {
+     "Forest": 0.5588,
+     "Shrubland": 0.0,
+     "Grassland": 0.3557,
+     "Wetland": 0.0,
+     "Cropland": 0.022,
+     "Built-up": 0.0001,
+     "Barren land": 0.0633,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.997,
+     "Shrubland": 0.562,
+     "Grassland": 0.997,
+     "Wetland": 0.001,
+     "Cropland": 0.755,
+     "Built-up": 0.98,
+     "Barren land": 0.029,
+     "Water": 0.004
+    },
+    "dominant": {
+     "Forest": 0.088,
+     "Shrubland": 0.001,
+     "Grassland": 0.783,
+     "Wetland": 0.0,
+     "Cropland": 0.128,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.01,
+     0.081,
+     0.528,
+     0.363,
+     0.018
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.455,
+    "caption": "Most of the area is grassland, roughly 55% of the patch. It also contains forest (30%) and cropland (10%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2020-05-10",
+     "2020-06-07",
+     "2020-09-17",
+     "2020-08-28",
+     "2020-05-25",
+     "2020-08-16"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.005,
+    "aot": 0.094,
+    "clear": 0.949
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.5,
+     "Grassland": 0.991,
+     "Wetland": 0.001,
+     "Cropland": 0.016,
+     "Built-up": 0.02,
+     "Barren land": 0.029,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.996,
+     "Shrubland": 0.0,
+     "Grassland": 0.004,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.002,
+     0.003,
+     0.035,
+     0.553,
+     0.407
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.715,
+    "caption": "Most of the area is forest, roughly 85% of the patch. Smaller parts are grassland (10%) and built-up area (5%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-05-27",
+     "2025-09-06",
+     "2025-08-12",
+     "2025-08-22",
+     "2025-08-20",
+     "2025-08-02"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.11,
+    "clear": 0.985
+   },
+   "forest_drop": -0.26,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 50-75%. That is a rise of about 26 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering."
+  },
+  {
+   "id": "su-re-33",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "regrowth",
+   "lat": -0.6,
+   "lon": 103.2,
+   "reference": {
+    "wc2020_forest": 0.1964,
+    "hansen_loss_2021_2024": 0.0004,
+    "hansen_loss_2018_2020": 0.3108,
+    "wc2020_fractions": {
+     "Forest": 0.1964,
+     "Shrubland": 0.0038,
+     "Grassland": 0.7993,
+     "Wetland": 0.0,
+     "Cropland": 0.0004,
+     "Built-up": 0.0,
+     "Barren land": 0.0001,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.991,
+     "Shrubland": 0.018,
+     "Grassland": 0.593,
+     "Wetland": 0.02,
+     "Cropland": 0.047,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.438,
+     "Shrubland": 0.019,
+     "Grassland": 0.013,
+     "Wetland": 0.001,
+     "Cropland": 0.528,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.047,
+     0.202,
+     0.705,
+     0.035,
+     0.01
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.335,
+    "caption": "This scene is dominated by cropland (about 55%). Smaller parts are forest (40%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-05-10",
+     "2020-08-13",
+     "2020-06-09",
+     "2020-05-30",
+     "2020-06-29",
+     "2020-10-27"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.0,
+    "aot": 0.114,
+    "clear": 0.806
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.007,
+     "Grassland": 0.007,
+     "Wetland": 0.016,
+     "Cropland": 0.047,
+     "Built-up": 0.002,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.932,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.068,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.001,
+     0.036,
+     0.962
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.865,
+    "caption": "A landscape mainly covered by cropland, around 95% of the image. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2025-06-30",
+     "2025-07-08",
+     "2025-05-24",
+     "2025-05-29",
+     "2025-10-11",
+     "2025-05-01"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.0,
+    "aot": 0.201,
+    "clear": 0.947
+   },
+   "forest_drop": -0.53,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at over 75%. That is a rise of about 53 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering."
+  },
+  {
+   "id": "su-re-34",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "regrowth",
+   "lat": -0.44,
+   "lon": 102.8,
+   "reference": {
+    "wc2020_forest": 0.39,
+    "hansen_loss_2021_2024": 0.0061,
+    "hansen_loss_2018_2020": 0.1899,
+    "wc2020_fractions": {
+     "Forest": 0.39,
+     "Shrubland": 0.0007,
+     "Grassland": 0.592,
+     "Wetland": 0.0,
+     "Cropland": 0.0098,
+     "Built-up": 0.0,
+     "Barren land": 0.0075,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.998,
+     "Shrubland": 0.438,
+     "Grassland": 1.0,
+     "Wetland": 0.008,
+     "Cropland": 0.107,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.053,
+     "Shrubland": 0.0,
+     "Grassland": 0.945,
+     "Wetland": 0.0,
+     "Cropland": 0.002,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.007,
+     0.105,
+     0.687,
+     0.197,
+     0.004
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.403,
+    "caption": "Most of the area is grassland, roughly 55% of the patch. It also contains forest (45%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-05-10",
+     "2020-08-13",
+     "2020-10-27",
+     "2020-08-28",
+     "2020-05-25",
+     "2020-07-04"
+    ],
+    "s1_dates": [
+     "2020-10-21",
+     "2020-09-15",
+     "2020-08-10",
+     "2020-07-05"
+    ],
+    "cloud": 0.0,
+    "aot": 0.123,
+    "clear": 0.928
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.971,
+     "Shrubland": 0.651,
+     "Grassland": 0.991,
+     "Wetland": 0.001,
+     "Cropland": 0.053,
+     "Built-up": 0.0,
+     "Barren land": 0.06,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.088,
+     "Shrubland": 0.476,
+     "Grassland": 0.42,
+     "Wetland": 0.0,
+     "Cropland": 0.016,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.072,
+     0.146,
+     0.397,
+     0.35,
+     0.035
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.429,
+    "caption": "Most of the area is shrubland, roughly 50% of the patch. There is also forest (40%) and grassland (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2025-08-22",
+     "2025-07-08",
+     "2025-06-30",
+     "2025-05-01",
+     "2025-09-18",
+     "2025-08-09"
+    ],
+    "s1_dates": [
+     "2025-10-31",
+     "2025-09-13",
+     "2025-07-27",
+     "2025-06-09"
+    ],
+    "cloud": 0.0,
+    "aot": 0.19,
+    "clear": 0.714
+   },
+   "forest_drop": -0.026,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 25-50%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: shrubland."
+  },
+  {
+   "id": "su-re-35",
+   "region": "sumatra",
+   "region_name": "Riau / Jambi, Sumatra",
+   "group": "regrowth",
+   "lat": 0.04,
+   "lon": 101.76,
+   "reference": {
+    "wc2020_forest": 0.4988,
+    "hansen_loss_2021_2024": 0.0063,
+    "hansen_loss_2018_2020": 0.4003,
+    "wc2020_fractions": {
+     "Forest": 0.4988,
+     "Shrubland": 0.001,
+     "Grassland": 0.1463,
+     "Wetland": 0.0,
+     "Cropland": 0.2986,
+     "Built-up": 0.0048,
+     "Barren land": 0.0506,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.993,
+     "Shrubland": 0.378,
+     "Grassland": 0.986,
+     "Wetland": 0.0,
+     "Cropland": 0.852,
+     "Built-up": 0.0,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.002,
+     "Shrubland": 0.0,
+     "Grassland": 0.73,
+     "Wetland": 0.0,
+     "Cropland": 0.268,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.017,
+     0.1,
+     0.449,
+     0.397,
+     0.037
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.467,
+    "caption": "Most of the area is grassland, roughly 50% of the patch. It also contains forest (45%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-10-27",
+     "2020-10-17",
+     "2020-08-28",
+     "2020-07-04",
+     "2020-08-16",
+     "2020-10-20"
+    ],
+    "s1_dates": [
+     "2020-10-26",
+     "2020-09-20",
+     "2020-08-15",
+     "2020-07-10"
+    ],
+    "cloud": 0.0,
+    "aot": 0.186,
+    "clear": 0.808
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.98,
+     "Shrubland": 0.016,
+     "Grassland": 0.963,
+     "Wetland": 0.026,
+     "Cropland": 0.706,
+     "Built-up": 0.0,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.098,
+     "Shrubland": 0.0,
+     "Grassland": 0.265,
+     "Wetland": 0.0,
+     "Cropland": 0.637,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.066,
+     0.181,
+     0.632,
+     0.097,
+     0.024
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.355,
+    "caption": "A landscape mainly covered by cropland, around 50% of the image. It also contains forest (40%) and grassland (10%). The spectral data indicate dense, healthy vegetation (mean NDVI 0.61).",
+    "s2_dates": [
+     "2025-10-04",
+     "2025-09-06",
+     "2025-07-16",
+     "2025-07-18",
+     "2025-06-23",
+     "2025-05-19"
+    ],
+    "s1_dates": [
+     "2025-10-24",
+     "2025-09-18",
+     "2025-08-13",
+     "2025-07-08"
+    ],
+    "cloud": 0.0,
+    "aot": 0.13,
+    "clear": 0.975
+   },
+   "forest_drop": 0.112,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 25-50%. That is a drop of about 11 percentage points in its expected forest share, so the plot is flagged for review."
+  },
+  {
+   "id": "we-fo-06",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "forest",
+   "lat": 7.16,
+   "lon": -6.06,
+   "reference": {
+    "wc2020_forest": 0.8696,
+    "hansen_loss_2021_2024": 0.0075,
+    "hansen_loss_2018_2020": 0.0014,
+    "wc2020_fractions": {
+     "Forest": 0.8696,
+     "Shrubland": 0.117,
+     "Grassland": 0.0121,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0001,
+     "Barren land": 0.0012,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.998,
+     "Grassland": 0.777,
+     "Wetland": 0.0,
+     "Cropland": 0.006,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.963,
+     "Shrubland": 0.033,
+     "Grassland": 0.004,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.025,
+     0.189,
+     0.453,
+     0.189,
+     0.144
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.449,
+    "caption": "A landscape mainly covered by forest, around 65% of the image. There is also shrubland (30%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2021-01-17",
+     "2020-11-13",
+     "2021-03-08",
+     "2020-12-23"
+    ],
+    "s1_dates": [
+     "2021-03-15",
+     "2021-02-07",
+     "2021-01-02",
+     "2020-11-27"
+    ],
+    "cloud": 0.0,
+    "aot": 0.103,
+    "clear": 0.998
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.996,
+     "Shrubland": 1.0,
+     "Grassland": 0.269,
+     "Wetland": 0.0,
+     "Cropland": 0.012,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.731,
+     "Shrubland": 0.269,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.055,
+     0.089,
+     0.353,
+     0.312,
+     0.191
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.514,
+    "caption": "Most of the area is forest, roughly 60% of the patch. Smaller parts are shrubland (40%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2024-11-07",
+     "2025-01-26",
+     "2024-12-17",
+     "2025-01-01",
+     "2024-12-02",
+     "2025-02-10"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-05",
+     "2024-11-13"
+    ],
+    "cloud": 0.0,
+    "aot": 0.321,
+    "clear": 1.0
+   },
+   "forest_drop": -0.065,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 25-50%. Its forest estimate does not change by enough to flag the plot. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-fo-07",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "forest",
+   "lat": 5.4,
+   "lon": -7.18,
+   "reference": {
+    "wc2020_forest": 1.0,
+    "hansen_loss_2021_2024": 0.0,
+    "hansen_loss_2018_2020": 0.0001,
+    "wc2020_fractions": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.996,
+     "Shrubland": 0.02,
+     "Grassland": 0.99,
+     "Wetland": 0.107,
+     "Cropland": 0.023,
+     "Built-up": 0.119,
+     "Barren land": 0.002,
+     "Water": 0.003
+    },
+    "dominant": {
+     "Forest": 0.588,
+     "Shrubland": 0.0,
+     "Grassland": 0.404,
+     "Wetland": 0.007,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.013,
+     0.048,
+     0.352,
+     0.512,
+     0.075
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.527,
+    "caption": "A landscape mainly covered by forest, around 50% of the image. Smaller parts are grassland (45%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2021-02-26",
+     "2020-12-18"
+    ],
+    "s1_dates": [
+     "2021-03-15",
+     "2021-02-07",
+     "2021-01-02",
+     "2020-11-27"
+    ],
+    "cloud": 0.201,
+    "aot": 0.2,
+    "clear": 0.575
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.068,
+     "Grassland": 0.053,
+     "Wetland": 0.002,
+     "Cropland": 0.0,
+     "Built-up": 0.016,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "Forest makes up about 95% of this tile. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2024-12-17",
+     "2024-11-27",
+     "2024-12-02",
+     "2024-12-27",
+     "2025-01-06"
+    ],
+    "s1_dates": [
+     "2025-03-06",
+     "2025-02-10",
+     "2025-01-17",
+     "2024-12-24"
+    ],
+    "cloud": 0.033,
+    "aot": 0.32,
+    "clear": 0.446
+   },
+   "forest_drop": -0.348,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at over 75%. That is a rise of about 35 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering. Some pixels were cloudy in every optical scene (20%), so radar carries more weight there. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-fo-08",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "forest",
+   "lat": 6.76,
+   "lon": -2.7,
+   "reference": {
+    "wc2020_forest": 0.9998,
+    "hansen_loss_2021_2024": 0.0,
+    "hansen_loss_2018_2020": 0.0118,
+    "wc2020_fractions": {
+     "Forest": 0.9998,
+     "Shrubland": 0.0002,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.321,
+     "Grassland": 0.818,
+     "Wetland": 0.016,
+     "Cropland": 0.023,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.001
+    },
+    "dominant": {
+     "Forest": 0.945,
+     "Shrubland": 0.001,
+     "Grassland": 0.05,
+     "Wetland": 0.002,
+     "Cropland": 0.002,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.011,
+     0.121,
+     0.866
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.838,
+    "caption": "Most of the area is forest, roughly 50% of the patch. Smaller parts are grassland (50%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-12-10",
+     "2020-11-30",
+     "2020-10-31",
+     "2021-01-04",
+     "2020-11-10"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.002,
+    "aot": 0.196,
+    "clear": 0.518
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.958,
+     "Shrubland": 0.953,
+     "Grassland": 0.98,
+     "Wetland": 0.01,
+     "Cropland": 0.06,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.035,
+     "Shrubland": 0.258,
+     "Grassland": 0.089,
+     "Wetland": 0.0,
+     "Cropland": 0.618,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.085,
+     0.614,
+     0.29,
+     0.006,
+     0.006
+    ],
+    "forest_pct_label": "10-25%",
+    "forest_expected": 0.231,
+    "caption": "Most of the area is cropland, roughly 60% of the patch. There is also grassland (25%) and forest (15%). The spectral data indicate moderately dense vegetation (mean NDVI 0.40).",
+    "s2_dates": [
+     "2024-11-29",
+     "2025-02-22",
+     "2025-01-13",
+     "2024-12-24",
+     "2025-01-03",
+     "2024-12-19"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.373,
+    "clear": 0.995
+   },
+   "forest_drop": 0.607,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 10-25%. That is a drop of about 61 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: shrubland. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-fo-09",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "forest",
+   "lat": 5.96,
+   "lon": -2.7,
+   "reference": {
+    "wc2020_forest": 1.0,
+    "hansen_loss_2021_2024": 0.0,
+    "hansen_loss_2018_2020": 0.0004,
+    "wc2020_fractions": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.002,
+     "Grassland": 0.731,
+     "Wetland": 0.002,
+     "Cropland": 0.023,
+     "Built-up": 0.593,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.01,
+     0.99
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.872,
+    "caption": "Forest makes up about 85% of this tile. There is also grassland (10%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-11-12",
+     "2021-01-09",
+     "2021-02-13",
+     "2020-12-07",
+     "2021-02-10"
+    ],
+    "s1_dates": [
+     "2021-03-05",
+     "2021-01-28",
+     "2020-12-23",
+     "2020-11-17"
+    ],
+    "cloud": 0.03,
+    "aot": 0.244,
+    "clear": 0.584
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.026,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 1.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.001,
+     0.999
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.875,
+    "caption": "Forest makes up about 100% of this tile. The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2025-01-05",
+     "2024-12-21",
+     "2025-01-18",
+     "2024-12-19",
+     "2025-02-04",
+     "2024-11-11"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.475,
+    "clear": 0.921
+   },
+   "forest_drop": -0.003,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot. Some pixels were cloudy in every optical scene (3%), so radar carries more weight there. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-fo-10",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "forest",
+   "lat": 7.0,
+   "lon": -7.26,
+   "reference": {
+    "wc2020_forest": 0.8254,
+    "hansen_loss_2021_2024": 0.0027,
+    "hansen_loss_2018_2020": 0.0673,
+    "wc2020_fractions": {
+     "Forest": 0.8254,
+     "Shrubland": 0.0352,
+     "Grassland": 0.1326,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0069,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.997,
+     "Shrubland": 0.679,
+     "Grassland": 0.974,
+     "Wetland": 0.007,
+     "Cropland": 0.002,
+     "Built-up": 0.0,
+     "Barren land": 0.004,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.268,
+     "Shrubland": 0.001,
+     "Grassland": 0.73,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.012,
+     0.038,
+     0.134,
+     0.413,
+     0.403
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.668,
+    "caption": "A landscape mainly covered by grassland, around 55% of the image. Smaller parts are forest (45%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2021-01-17",
+     "2020-12-23",
+     "2020-11-13",
+     "2021-02-06",
+     "2020-11-08"
+    ],
+    "s1_dates": [
+     "2021-03-15",
+     "2021-02-07",
+     "2021-01-02",
+     "2020-11-27"
+    ],
+    "cloud": 0.0,
+    "aot": 0.099,
+    "clear": 0.95
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.982,
+     "Grassland": 0.974,
+     "Wetland": 0.01,
+     "Cropland": 0.01,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.967,
+     "Shrubland": 0.013,
+     "Grassland": 0.02,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.006,
+     0.038,
+     0.185,
+     0.503,
+     0.269
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.626,
+    "caption": "Most of the area is forest, roughly 90% of the patch. It also contains shrubland (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2024-12-27",
+     "2025-01-26",
+     "2025-01-01",
+     "2024-12-02",
+     "2025-01-21",
+     "2024-12-17"
+    ],
+    "s1_dates": [
+     "2025-03-06",
+     "2025-02-10",
+     "2025-01-17",
+     "2024-12-24"
+    ],
+    "cloud": 0.0,
+    "aot": 0.247,
+    "clear": 1.0
+   },
+   "forest_drop": 0.042,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 50-75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "we-lo-00",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 7.4,
+   "lon": -7.5,
+   "reference": {
+    "wc2020_forest": 0.543,
+    "hansen_loss_2021_2024": 0.1809,
+    "hansen_loss_2018_2020": 0.0902,
+    "wc2020_fractions": {
+     "Forest": 0.543,
+     "Shrubland": 0.1512,
+     "Grassland": 0.2593,
+     "Wetland": 0.0,
+     "Cropland": 0.0008,
+     "Built-up": 0.0265,
+     "Barren land": 0.0193,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.991,
+     "Grassland": 0.893,
+     "Wetland": 0.005,
+     "Cropland": 0.06,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.999,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.004,
+     0.007,
+     0.051,
+     0.26,
+     0.678
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.777,
+    "caption": "Forest makes up about 80% of this tile. Smaller parts are shrubland (15%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2020-11-13",
+     "2020-12-23",
+     "2021-01-17",
+     "2021-01-20",
+     "2020-12-31",
+     "2021-01-27"
+    ],
+    "s1_dates": [
+     "2021-03-15",
+     "2021-02-07",
+     "2021-01-02",
+     "2020-11-27"
+    ],
+    "cloud": 0.0,
+    "aot": 0.155,
+    "clear": 0.996
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.997,
+     "Shrubland": 0.984,
+     "Grassland": 0.881,
+     "Wetland": 0.165,
+     "Cropland": 0.202,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.999,
+     "Shrubland": 0.0,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.003,
+     0.01,
+     0.014,
+     0.081,
+     0.892
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.839,
+    "caption": "Forest makes up about 90% of this tile. There is also grassland (10%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2024-12-30",
+     "2025-01-26",
+     "2024-12-20",
+     "2025-01-04",
+     "2024-12-02"
+    ],
+    "s1_dates": [
+     "2025-03-06",
+     "2025-02-10",
+     "2025-01-17",
+     "2024-12-24"
+    ],
+    "cloud": 0.0,
+    "aot": 0.256,
+    "clear": 0.999
+   },
+   "forest_drop": -0.062,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "we-lo-01",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 5.72,
+   "lon": -3.82,
+   "reference": {
+    "wc2020_forest": 0.9919,
+    "hansen_loss_2021_2024": 0.1765,
+    "hansen_loss_2018_2020": 0.1784,
+    "wc2020_fractions": {
+     "Forest": 0.9919,
+     "Shrubland": 0.0059,
+     "Grassland": 0.0022,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.867,
+     "Shrubland": 0.053,
+     "Grassland": 0.706,
+     "Wetland": 0.002,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.999,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.03,
+     0.025,
+     0.147,
+     0.512,
+     0.285
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.632,
+    "caption": "A landscape mainly covered by grassland, around 50% of the image. It also contains forest (50%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-11-10",
+     "2020-10-21",
+     "2020-11-30"
+    ],
+    "s1_dates": [
+     "2021-03-10",
+     "2021-02-02",
+     "2020-12-28",
+     "2020-11-22"
+    ],
+    "cloud": 0.0,
+    "aot": 0.173,
+    "clear": 0.664
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.988,
+     "Shrubland": 0.001,
+     "Grassland": 0.958,
+     "Wetland": 0.0,
+     "Cropland": 0.958,
+     "Built-up": 0.893,
+     "Barren land": 0.037,
+     "Water": 0.003
+    },
+    "dominant": {
+     "Forest": 0.072,
+     "Shrubland": 0.0,
+     "Grassland": 0.25,
+     "Wetland": 0.0,
+     "Cropland": 0.678,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.04,
+     0.303,
+     0.499,
+     0.126,
+     0.032
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.35,
+    "caption": "Most of the area is cropland, roughly 60% of the patch. There is also grassland (20%) and forest (15%). The spectral data indicate moderately dense vegetation (mean NDVI 0.51).",
+    "s2_dates": [
+     "2024-10-25",
+     "2025-01-03",
+     "2024-11-29"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-07",
+     "2024-11-20"
+    ],
+    "cloud": 0.2,
+    "aot": 0.308,
+    "clear": 0.438
+   },
+   "forest_drop": 0.282,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 25-50%. That is a drop of about 28 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: cropland, built-up. Some pixels were cloudy in every optical scene (20%), so radar carries more weight there. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-lo-02",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 6.84,
+   "lon": -2.78,
+   "reference": {
+    "wc2020_forest": 0.9943,
+    "hansen_loss_2021_2024": 0.1634,
+    "hansen_loss_2018_2020": 0.01,
+    "wc2020_fractions": {
+     "Forest": 0.9943,
+     "Shrubland": 0.0049,
+     "Grassland": 0.0003,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0001,
+     "Barren land": 0.0004,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.995,
+     "Shrubland": 0.002,
+     "Grassland": 0.133,
+     "Wetland": 0.007,
+     "Cropland": 0.037,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.366,
+     "Shrubland": 0.0,
+     "Grassland": 0.603,
+     "Wetland": 0.025,
+     "Cropland": 0.006,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.003,
+     0.0,
+     0.015,
+     0.166,
+     0.815
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.823,
+    "caption": "A landscape mainly covered by forest, around 65% of the image. There is also grassland (35%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-12-05",
+     "2021-01-04",
+     "2020-11-10",
+     "2020-11-15",
+     "2021-02-23"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.013,
+    "aot": 0.247,
+    "clear": 0.569
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.98,
+     "Shrubland": 0.835,
+     "Grassland": 0.915,
+     "Wetland": 0.018,
+     "Cropland": 0.003,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.911,
+     "Shrubland": 0.008,
+     "Grassland": 0.075,
+     "Wetland": 0.0,
+     "Cropland": 0.005,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.015,
+     0.016,
+     0.063,
+     0.412,
+     0.494
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.717,
+    "caption": "A landscape mainly covered by forest, around 100% of the image. The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2024-12-04",
+     "2025-01-13",
+     "2024-11-09",
+     "2025-01-03",
+     "2024-12-24",
+     "2024-12-19"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.432,
+    "clear": 0.975
+   },
+   "forest_drop": 0.106,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. That is a drop of about 11 percentage points in its expected forest share, so the plot is flagged for review. Newly detected in 2025: shrubland, grassland. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-lo-03",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 6.92,
+   "lon": -3.1,
+   "reference": {
+    "wc2020_forest": 0.8972,
+    "hansen_loss_2021_2024": 0.174,
+    "hansen_loss_2018_2020": 0.0754,
+    "wc2020_fractions": {
+     "Forest": 0.8972,
+     "Shrubland": 0.0999,
+     "Grassland": 0.001,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0004,
+     "Barren land": 0.0016,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.98,
+     "Shrubland": 0.026,
+     "Grassland": 0.915,
+     "Wetland": 0.001,
+     "Cropland": 0.148,
+     "Built-up": 0.001,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.004,
+     "Shrubland": 0.0,
+     "Grassland": 0.991,
+     "Wetland": 0.0,
+     "Cropland": 0.005,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.028,
+     0.061,
+     0.312,
+     0.312,
+     0.286
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.576,
+    "caption": "A landscape mainly covered by grassland, around 55% of the image. It also contains forest (45%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2021-01-14",
+     "2020-12-15",
+     "2020-11-15",
+     "2020-11-20",
+     "2021-02-13"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.019,
+    "aot": 0.214,
+    "clear": 0.535
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.706,
+     "Grassland": 0.932,
+     "Wetland": 0.011,
+     "Cropland": 0.053,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.882,
+     "Shrubland": 0.0,
+     "Grassland": 0.112,
+     "Wetland": 0.0,
+     "Cropland": 0.006,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.005,
+     0.015,
+     0.142,
+     0.34,
+     0.499
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.705,
+    "caption": "This scene is dominated by forest (about 100%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2024-12-04",
+     "2025-01-13",
+     "2024-12-19",
+     "2024-12-24",
+     "2025-01-03",
+     "2024-12-14"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.332,
+    "clear": 0.942
+   },
+   "forest_drop": -0.129,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at over 75%. That is a rise of about 13 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering. Newly detected in 2025: shrubland. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-lo-04",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 5.56,
+   "lon": -4.06,
+   "reference": {
+    "wc2020_forest": 0.8319,
+    "hansen_loss_2021_2024": 0.1854,
+    "hansen_loss_2018_2020": 0.0634,
+    "wc2020_fractions": {
+     "Forest": 0.8319,
+     "Shrubland": 0.0927,
+     "Grassland": 0.0255,
+     "Wetland": 0.0,
+     "Cropland": 0.0001,
+     "Built-up": 0.0272,
+     "Barren land": 0.0207,
+     "Water": 0.0019
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.001,
+     "Grassland": 0.971,
+     "Wetland": 0.005,
+     "Cropland": 0.852,
+     "Built-up": 0.999,
+     "Barren land": 0.005,
+     "Water": 0.016
+    },
+    "dominant": {
+     "Forest": 0.316,
+     "Shrubland": 0.0,
+     "Grassland": 0.012,
+     "Wetland": 0.001,
+     "Cropland": 0.67,
+     "Built-up": 0.001,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.021,
+     0.085,
+     0.554,
+     0.297,
+     0.044
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.448,
+    "caption": "A landscape mainly covered by cropland, around 50% of the image. There is also forest (30%) and grassland (15%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2020-10-21",
+     "2020-12-20",
+     "2021-02-13",
+     "2020-11-20"
+    ],
+    "s1_dates": [
+     "2021-03-10",
+     "2021-02-02",
+     "2020-12-28",
+     "2020-11-22"
+    ],
+    "cloud": 0.118,
+    "aot": 0.204,
+    "clear": 0.482
+   },
+   "after": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.002,
+     "Grassland": 0.998,
+     "Wetland": 0.001,
+     "Cropland": 0.967,
+     "Built-up": 0.998,
+     "Barren land": 0.016,
+     "Water": 0.008
+    },
+    "dominant": {
+     "Forest": 0.984,
+     "Shrubland": 0.0,
+     "Grassland": 0.005,
+     "Wetland": 0.0,
+     "Cropland": 0.01,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.002,
+     0.0,
+     0.059,
+     0.562,
+     0.377
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.703,
+    "caption": "Most of the area is forest, roughly 75% of the patch. There is also cropland (15%) and grassland (5%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2025-02-07",
+     "2025-03-09",
+     "2024-10-25",
+     "2024-11-14",
+     "2024-11-09"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-12",
+     "2024-11-13"
+    ],
+    "cloud": 0.04,
+    "aot": 0.318,
+    "clear": 0.501
+   },
+   "forest_drop": -0.255,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 50-75%. That is a rise of about 26 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering. Some pixels were cloudy in every optical scene (12%), so radar carries more weight there. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-lo-05",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "loss",
+   "lat": 7.0,
+   "lon": -2.62,
+   "reference": {
+    "wc2020_forest": 0.9998,
+    "hansen_loss_2021_2024": 0.1697,
+    "hansen_loss_2018_2020": 0.0044,
+    "wc2020_fractions": {
+     "Forest": 0.9998,
+     "Shrubland": 0.0002,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 1.0,
+     "Shrubland": 0.947,
+     "Grassland": 0.407,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.912,
+     "Shrubland": 0.085,
+     "Grassland": 0.003,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.002,
+     0.0,
+     0.032,
+     0.436,
+     0.53
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.748,
+    "caption": "Most of the area is forest, roughly 70% of the patch. There is also shrubland (25%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2021-01-04",
+     "2020-12-30",
+     "2021-02-18",
+     "2020-10-31",
+     "2021-01-14",
+     "2020-11-10"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.0,
+    "aot": 0.289,
+    "clear": 0.75
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.998,
+     "Shrubland": 0.94,
+     "Grassland": 0.407,
+     "Wetland": 0.0,
+     "Cropland": 0.042,
+     "Built-up": 0.0,
+     "Barren land": 0.002,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.002,
+     "Shrubland": 0.997,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.001,
+     0.0,
+     0.003,
+     0.073,
+     0.924
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.855,
+    "caption": "A landscape mainly covered by shrubland, around 70% of the image. Smaller parts are forest (25%). The data were acquired in summer (June to August).",
+    "s2_dates": [
+     "2024-12-14",
+     "2025-02-22",
+     "2025-01-13",
+     "2025-01-03",
+     "2024-12-19",
+     "2025-02-27"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.388,
+    "clear": 0.99
+   },
+   "forest_drop": -0.107,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at over 75%. That is a rise of about 11 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-no-11",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "nonforest",
+   "lat": 7.56,
+   "lon": -2.22,
+   "reference": {
+    "wc2020_forest": 0.0627,
+    "hansen_loss_2021_2024": 0.0015,
+    "hansen_loss_2018_2020": 0.0023,
+    "wc2020_fractions": {
+     "Forest": 0.0627,
+     "Shrubland": 0.4111,
+     "Grassland": 0.5156,
+     "Wetland": 0.0,
+     "Cropland": 0.0009,
+     "Built-up": 0.0,
+     "Barren land": 0.0097,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.963,
+     "Shrubland": 0.953,
+     "Grassland": 0.852,
+     "Wetland": 0.016,
+     "Cropland": 0.119,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.815,
+     "Shrubland": 0.059,
+     "Grassland": 0.125,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.068,
+     0.249,
+     0.282,
+     0.249,
+     0.153
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.444,
+    "caption": "This scene is dominated by forest (about 70%). There is also grassland (20%) and shrubland (10%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2020-12-27",
+     "2020-12-07",
+     "2021-02-25",
+     "2021-02-15",
+     "2020-11-17",
+     "2021-01-26"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.0,
+    "aot": 0.229,
+    "clear": 0.988
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.924,
+     "Shrubland": 0.5,
+     "Grassland": 0.999,
+     "Wetland": 0.012,
+     "Cropland": 0.053,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.001,
+     "Shrubland": 0.0,
+     "Grassland": 0.999,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.497,
+     0.403,
+     0.09,
+     0.004,
+     0.006
+    ],
+    "forest_pct_label": "5-10%",
+    "forest_expected": 0.15,
+    "caption": "Grassland makes up about 80% of this tile. There is also shrubland (15%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2024-11-06",
+     "2024-12-26",
+     "2024-11-21",
+     "2024-12-01",
+     "2024-12-11",
+     "2025-01-15"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.296,
+    "clear": 0.999
+   },
+   "forest_drop": 0.294,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 5-10%. That is a drop of about 29 percentage points in its expected forest share, so the plot is flagged for review."
+  },
+  {
+   "id": "we-no-12",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "nonforest",
+   "lat": 6.84,
+   "lon": -5.1,
+   "reference": {
+    "wc2020_forest": 0.1627,
+    "hansen_loss_2021_2024": 0.0028,
+    "hansen_loss_2018_2020": 0.0112,
+    "wc2020_fractions": {
+     "Forest": 0.1627,
+     "Shrubland": 0.5485,
+     "Grassland": 0.2825,
+     "Wetland": 0.0,
+     "Cropland": 0.0002,
+     "Built-up": 0.0,
+     "Barren land": 0.0062,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.999,
+     "Shrubland": 0.932,
+     "Grassland": 0.997,
+     "Wetland": 0.085,
+     "Cropland": 0.023,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.113,
+     "Shrubland": 0.0,
+     "Grassland": 0.886,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.013,
+     0.104,
+     0.321,
+     0.468,
+     0.094
+    ],
+    "forest_pct_label": "50-75%",
+    "forest_expected": 0.514,
+    "caption": "Most of the area is grassland, roughly 60% of the patch. It also contains forest (40%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2020-11-13",
+     "2020-10-21",
+     "2021-01-17",
+     "2020-12-18"
+    ],
+    "s1_dates": [
+     "2021-03-10",
+     "2021-02-02",
+     "2020-12-28",
+     "2020-11-22"
+    ],
+    "cloud": 0.0,
+    "aot": 0.127,
+    "clear": 0.957
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.991,
+     "Shrubland": 0.947,
+     "Grassland": 0.947,
+     "Wetland": 0.012,
+     "Cropland": 0.047,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.81,
+     "Shrubland": 0.16,
+     "Grassland": 0.02,
+     "Wetland": 0.0,
+     "Cropland": 0.01,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.008,
+     0.171,
+     0.527,
+     0.249,
+     0.044
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.423,
+    "caption": "Most of the area is forest, roughly 50% of the patch. Smaller parts are shrubland (45%) and grassland (5%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2024-11-07",
+     "2025-01-26",
+     "2025-01-11",
+     "2025-02-10",
+     "2025-01-13",
+     "2024-12-19"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-12",
+     "2024-11-13"
+    ],
+    "cloud": 0.0,
+    "aot": 0.3,
+    "clear": 0.972
+   },
+   "forest_drop": 0.091,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 50-75% of the plot; in 2025 at 25-50%. Its forest estimate does not change by enough to flag the plot."
+  },
+  {
+   "id": "we-no-13",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "nonforest",
+   "lat": 7.48,
+   "lon": -2.38,
+   "reference": {
+    "wc2020_forest": 0.007,
+    "hansen_loss_2021_2024": 0.0043,
+    "hansen_loss_2018_2020": 0.0037,
+    "wc2020_fractions": {
+     "Forest": 0.007,
+     "Shrubland": 0.0726,
+     "Grassland": 0.9089,
+     "Wetland": 0.0,
+     "Cropland": 0.0002,
+     "Built-up": 0.0001,
+     "Barren land": 0.0112,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.94,
+     "Shrubland": 0.986,
+     "Grassland": 0.881,
+     "Wetland": 0.165,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.157,
+     "Shrubland": 0.139,
+     "Grassland": 0.704,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.08,
+     0.159,
+     0.113,
+     0.186,
+     0.462
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.597,
+    "caption": "Most of the area is shrubland, roughly 45% of the patch. There is also grassland (30%), forest (15%) and wetland (10%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2020-12-27",
+     "2021-02-10",
+     "2021-02-15",
+     "2020-12-30",
+     "2021-01-26",
+     "2021-01-21"
+    ],
+    "s1_dates": [
+     "2021-03-11",
+     "2021-02-03",
+     "2020-12-29",
+     "2020-11-23"
+    ],
+    "cloud": 0.0,
+    "aot": 0.275,
+    "clear": 0.991
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.947,
+     "Shrubland": 0.997,
+     "Grassland": 0.998,
+     "Wetland": 0.245,
+     "Cropland": 0.009,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.0,
+     "Shrubland": 0.0,
+     "Grassland": 1.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.678,
+     0.293,
+     0.027,
+     0.001,
+     0.001
+    ],
+    "forest_pct_label": "5-10%",
+    "forest_expected": 0.114,
+    "caption": "Grassland makes up about 85% of this tile. It also contains shrubland (10%). The data were acquired in winter (December to February).",
+    "s2_dates": [
+     "2024-12-14",
+     "2024-11-06",
+     "2024-12-26",
+     "2024-11-21",
+     "2024-12-01"
+    ],
+    "s1_dates": [
+     "2025-03-08",
+     "2025-01-31",
+     "2024-12-26",
+     "2024-11-20"
+    ],
+    "cloud": 0.0,
+    "aot": 0.149,
+    "clear": 1.0
+   },
+   "forest_drop": 0.483,
+   "flag": "possible_loss",
+   "explanation": "Around the end of 2020 the model puts forest at over 75% of the plot; in 2025 at 5-10%. That is a drop of about 48 percentage points in its expected forest share, so the plot is flagged for review."
+  },
+  {
+   "id": "we-no-14",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "nonforest",
+   "lat": 6.92,
+   "lon": -5.02,
+   "reference": {
+    "wc2020_forest": 0.1521,
+    "hansen_loss_2021_2024": 0.0038,
+    "hansen_loss_2018_2020": 0.0135,
+    "wc2020_fractions": {
+     "Forest": 0.1521,
+     "Shrubland": 0.2911,
+     "Grassland": 0.5338,
+     "Wetland": 0.0001,
+     "Cropland": 0.0009,
+     "Built-up": 0.0146,
+     "Barren land": 0.0075,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.996,
+     "Shrubland": 0.148,
+     "Grassland": 0.984,
+     "Wetland": 0.223,
+     "Cropland": 0.047,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.592,
+     "Shrubland": 0.0,
+     "Grassland": 0.407,
+     "Wetland": 0.0,
+     "Cropland": 0.001,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.032,
+     0.323,
+     0.533,
+     0.093,
+     0.019
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.333,
+    "caption": "Most of the area is forest, roughly 50% of the patch. It also contains grassland (45%) and shrubland (5%). The data were acquired in autumn (September to November).",
+    "s2_dates": [
+     "2021-01-17",
+     "2020-10-21",
+     "2021-01-19"
+    ],
+    "s1_dates": [
+     "2021-03-10",
+     "2021-02-02",
+     "2020-12-28",
+     "2020-11-22"
+    ],
+    "cloud": 0.003,
+    "aot": 0.132,
+    "clear": 0.979
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.977,
+     "Shrubland": 0.974,
+     "Grassland": 0.991,
+     "Wetland": 0.014,
+     "Cropland": 0.047,
+     "Built-up": 0.0,
+     "Barren land": 0.001,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.003,
+     "Shrubland": 0.464,
+     "Grassland": 0.526,
+     "Wetland": 0.0,
+     "Cropland": 0.007,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.074,
+     0.488,
+     0.335,
+     0.075,
+     0.029
+    ],
+    "forest_pct_label": "10-25%",
+    "forest_expected": 0.289,
+    "caption": "This scene is dominated by shrubland (about 45%). Smaller parts are grassland (35%) and forest (20%). The spectral data indicate sparse vegetation (mean NDVI 0.27).",
+    "s2_dates": [
+     "2025-01-11",
+     "2025-01-26",
+     "2025-02-10",
+     "2025-01-13",
+     "2024-12-29"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-12",
+     "2024-11-13"
+    ],
+    "cloud": 0.002,
+    "aot": 0.305,
+    "clear": 0.973
+   },
+   "forest_drop": 0.044,
+   "flag": "no_change",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at 10-25%. Its forest estimate does not change by enough to flag the plot. Newly detected in 2025: shrubland. The optical images for 2025 are hazy, which lowers confidence."
+  },
+  {
+   "id": "we-re-30",
+   "region": "west_africa",
+   "region_name": "Cote d'Ivoire / Ghana cocoa belt",
+   "group": "regrowth",
+   "lat": 7.24,
+   "lon": -4.3,
+   "reference": {
+    "wc2020_forest": 0.4512,
+    "hansen_loss_2021_2024": 0.0142,
+    "hansen_loss_2018_2020": 0.1813,
+    "wc2020_fractions": {
+     "Forest": 0.4512,
+     "Shrubland": 0.2173,
+     "Grassland": 0.3303,
+     "Wetland": 0.0,
+     "Cropland": 0.0002,
+     "Built-up": 0.0007,
+     "Barren land": 0.0001,
+     "Water": 0.0
+    }
+   },
+   "before": {
+    "presence": {
+     "Forest": 0.98,
+     "Shrubland": 0.047,
+     "Grassland": 0.996,
+     "Wetland": 0.002,
+     "Cropland": 0.378,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.0,
+     "Shrubland": 0.0,
+     "Grassland": 0.995,
+     "Wetland": 0.0,
+     "Cropland": 0.005,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.06,
+     0.284,
+     0.53,
+     0.118,
+     0.009
+    ],
+    "forest_pct_label": "25-50%",
+    "forest_expected": 0.334,
+    "caption": "Grassland makes up about 60% of this tile. Smaller parts are forest (35%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2021-01-04",
+     "2021-01-09",
+     "2021-02-23",
+     "2021-01-19",
+     "2020-10-31"
+    ],
+    "s1_dates": [
+     "2021-03-10",
+     "2021-02-02",
+     "2020-12-28",
+     "2020-11-22"
+    ],
+    "cloud": 0.0,
+    "aot": 0.198,
+    "clear": 0.672
+   },
+   "after": {
+    "presence": {
+     "Forest": 0.998,
+     "Shrubland": 0.958,
+     "Grassland": 0.593,
+     "Wetland": 0.026,
+     "Cropland": 0.005,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "dominant": {
+     "Forest": 0.999,
+     "Shrubland": 0.001,
+     "Grassland": 0.0,
+     "Wetland": 0.0,
+     "Cropland": 0.0,
+     "Built-up": 0.0,
+     "Barren land": 0.0,
+     "Water": 0.0
+    },
+    "forest_pct_dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.002,
+     0.016,
+     0.982
+    ],
+    "forest_pct_label": "over 75%",
+    "forest_expected": 0.87,
+    "caption": "Forest makes up about 90% of this tile. Smaller parts are shrubland (5%). The data were acquired in spring (March to May).",
+    "s2_dates": [
+     "2024-12-19",
+     "2024-12-29",
+     "2024-12-04",
+     "2025-01-13",
+     "2025-01-03"
+    ],
+    "s1_dates": [
+     "2025-03-13",
+     "2025-02-05",
+     "2025-01-12",
+     "2024-11-13"
+    ],
+    "cloud": 0.0,
+    "aot": 0.242,
+    "clear": 0.993
+   },
+   "forest_drop": -0.536,
+   "flag": "possible_gain",
+   "explanation": "Around the end of 2020 the model puts forest at 25-50% of the plot; in 2025 at over 75%. That is a rise of about 54 percentage points, so the plot is marked as possible forest gain. Regrowth is often a plantation or fallow land, not natural forest recovering. Newly detected in 2025: shrubland."
+  }
+ ],
+ "loss_flag_pp": 0.1
+}
