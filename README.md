@@ -98,7 +98,11 @@ Each step is resumable. On one RTX PRO 6000, preprocessing takes about 30 minute
 
 ## Using the released model
 
-The weights are on Hugging Face (link to be added on upload). Each checkpoint folder holds `lm/` (the fine-tuned SmolLM2 in Hugging Face format), `proj.pt` (projector and image start/end vectors) and `band_stats.json` (per-band normalisation; new imagery must be standardised with exactly these values).
+The released model (run 3) is on Hugging Face at [sambit9238/sentinel-vlm](https://huggingface.co/sambit9238/sentinel-vlm), under the same research-only licence. The folder holds `lm/` (the fine-tuned SmolLM2 in Hugging Face format), `proj.pt` (projector and image start/end vectors) and `band_stats.json` (per-band normalisation; new imagery must be standardised with exactly these values).
+
+```bash
+hf download sambit9238/sentinel-vlm --local-dir checkpoints/sentinel-vlm
+```
 
 ```python
 import sys; sys.path[:0] = [".", "scripts"]
@@ -106,7 +110,7 @@ from pathlib import Path
 from eval_dfc import load
 from eo_vlm.model import SMOLVLM2
 
-model, tok = load(Path("checkpoints/run3_worldcover"), SMOLVLM2)
+model, tok = load(Path("checkpoints/sentinel-vlm"), SMOLVLM2)
 ```
 
 `scripts/eval_dfc.py` shows the full path from DOFA features to presence scores, dominant-class scores and generated captions.
