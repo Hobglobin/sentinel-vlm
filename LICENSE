@@ -1,0 +1,27 @@
+EO-VLM Research Use Licence
+
+Copyright (c) 2026 Hobglobin
+
+This licence covers the code, documentation, results and trained model weights published
+in this repository and in its accompanying Hugging Face model repository ("the Materials").
+
+1. Permission. You may use, copy, modify and share the Materials free of charge for
+   non-commercial research and educational purposes only.
+
+2. No commercial use. Any use of the Materials, or of anything derived from them, in a
+   commercial product or service, or to provide a paid service, requires prior written
+   permission from the copyright holder.
+
+3. Attribution. Copies and derivative works must keep this licence and a notice crediting
+   the copyright holder. Scientific publications that use the Materials should cite this
+   repository and the third-party works listed in README.md.
+
+4. Third-party terms. The Materials depend on third-party models and datasets (including
+   SmolVLM2, DOFA, SEN12MS, DFC2020 and ESA WorldCover) that have their own licences and
+   terms of use. You are responsible for complying with them. This licence grants no rights
+   in any third-party material.
+
+5. No warranty. The Materials are provided "as is", without warranty of any kind. The
+   copyright holder is not liable for any claim, damage or other liability arising from
+   their use. The model's outputs are screening aids, not determinations, and must not be
+   relied on for legal, regulatory or safety decisions.

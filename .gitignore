@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+runs/
+logs/
+demo/ref/
+demo/patches/
+demo/patches_v1/
+demo/site/img/
+demo/site/data.json
+demo/plots*.json

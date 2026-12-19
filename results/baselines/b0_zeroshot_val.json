@@ -1,0 +1,28 @@
+{
+ "micro_f1": 0.09079445145018916,
+ "macro_f1": 0.049354871470174685,
+ "exact_match": 0.006085192697768763,
+ "hallucination_rate": 0.003017394391196308,
+ "per_class_f1": {
+  "Forest": 0.013986013986013986,
+  "Shrubland": 0.0,
+  "Grassland": 0.0,
+  "Wetland": 0.005,
+  "Cropland": 0.0299625468164794,
+  "Built-up": 0.0,
+  "Barren land": 0.0,
+  "Water": 0.3458904109589041
+ },
+ "dominant_oa": 0.07403651115618662,
+ "dominant_aa": 0.14383836624923213,
+ "dominant_recall": {
+  "Forest": 0.02631578947368421,
+  "Shrubland": 1.0,
+  "Grassland": 0.0,
+  "Wetland": 0.0,
+  "Cropland": 0.02564102564102564,
+  "Built-up": 0.016129032258064516,
+  "Barren land": 0.0,
+  "Water": 0.08262108262108261
+ }
+}

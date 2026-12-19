@@ -1,0 +1,21 @@
+# Tested versions (Python 3.12, CUDA 12.8, RTX PRO 6000 Blackwell).
+# Install torch first from the CUDA index, e.g.
+#   uv pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.27.1
+accelerate==1.16.0
+peft==0.22.0
+safetensors==0.8.0
+huggingface-hub==2.8.0
+torchgeo==0.10.1
+liger-kernel==0.8.7
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+pillow==13.0.0
+tifffile==2026.12.12
+num2words==0.5.14
+rasterio==1.5.2
+pyproj==3.8.0
+tqdm==4.70.2

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest change plot check</title>
+<meta name="claude:search" content="A research demo that checks farm plots for forest loss and forest gain since the end of 2020. Pick a plot to see Sentinel-2 and Sentinel-1 radar images from 2020 and 2025 side by side, a multispectral vision-language model's verdict and explanation, its answers to follow-up questions, and a comparison with public forest-loss maps. Similar to a deforestation screening or due-diligence evidence viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Libre+Franklin:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17191c);--panel:light-dark(#f6f6f6,#202327);--ink:light-dark(#1e2124,#ecedee);--mute:light-dark(#5f646a,#a3a8ae);--line:light-dark(#dcdcdc,#31353a);--char:#16181b;--signal:light-dark(#c94a1c,#e85d2a);--leaf:light-dark(#2e7d4f,#5cbf86);--chip:light-dark(#efefef,#2a2d32)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-family:"Libre Franklin",system-ui,sans-serif}
+h1{font-size:clamp(32px,4.4vw,48px);font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);font-weight:800}
+h3{font-size:18px;font-weight:800}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--char);color:#ecedee}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px/1 "Libre Franklin",system-ui,sans-serif;color:#ecedee;text-decoration:none;margin-bottom:14px}
+.brand svg{width:32px;height:32px;flex:none}
+.brand span{color:#a3a8ae;font:500 14px/1.2 "DM Sans",system-ui,sans-serif}
+header .wrap{display:grid;gap:10px}
+header p{max-width:70ch;color:#c4c8cd}
+.note{font-size:14px;color:#a3a8ae}
+.work{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;display:grid;gap:10px}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:inherit;cursor:pointer}
+.f{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--chip);font-size:14px;font-weight:600}
+.f[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+#list{display:flex;flex-direction:column;gap:4px;max-height:640px;overflow-y:auto;padding-right:2px}
+#list>*{flex:none}
+@media(max-width:860px){#list{max-height:300px}}
+.row{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:8px;border:1px solid transparent;background:none;min-height:44px;line-height:1.35}
+.row .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.row:hover{background:var(--chip)}
+.row[aria-current=true]{background:var(--chip);border-color:var(--signal);box-shadow:inset 3px 0 0 var(--signal)}
+.row b{font-weight:800}
+.row small{display:block;margin-top:4px;color:var(--mute);font-size:13px}
+.pill{display:inline-block;padding:2px 10px;border-radius:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.pill.loss{background:var(--signal);color:#fff}
+.pill.ok{background:var(--chip);color:var(--ink);border:1px solid var(--line)}
+.pill.gain{background:var(--leaf);color:#fff}
+.pill.nf{background:var(--chip);color:var(--ink);border:1px solid var(--line)}
+.detail{display:grid;gap:16px}
+.views{display:flex;flex-wrap:wrap;gap:6px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+figure{margin:0;display:grid;gap:6px}
+figure img{width:100%;aspect-ratio:1;display:block;border-radius:8px;image-rendering:auto;background:var(--chip)}
+figcaption{font-size:14px;color:var(--mute)}
+figcaption b{color:var(--ink)}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:14px}
+.vhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.vhead .pill{font-size:15px;padding:4px 14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:560px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.dist{display:grid;gap:3px}
+.dist div{display:grid;grid-template-columns:70px minmax(0,1fr) 38px;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+.dist i{display:block;height:10px;border-radius:5px;background:var(--leaf)}
+.dist .top i{background:var(--ink)}
+.ref{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px;font-size:15px}
+.ask{display:flex;flex-wrap:wrap;gap:6px}
+.ans{font-size:15px;min-height:24px}
+blockquote{margin:0;padding-left:12px;border-left:3px solid var(--line);color:var(--mute);font-size:15px}
+.meta{font-size:13px;color:var(--mute)}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-block:18px}
+@media(max-width:700px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.score div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+.score b{display:block;font-size:40px;font-weight:800;line-height:1}
+.score span{font-size:14px;color:var(--mute)}
+.score .hit b{color:var(--ink)}.score .miss b{color:var(--signal)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--panel)}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+th button{background:none;border:0;padding:0;font-weight:600;color:inherit;min-height:32px}
+td.n{font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--chip)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:16px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols p,.cols li{font-size:15px;color:var(--mute)}
+.cols ul{margin:6px 0 0;padding-left:18px}
+footer{background:var(--char);color:#a3a8ae;font-size:14px}
+footer a{color:#ecedee}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;background:var(--c);vertical-align:-1px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <a class="brand" href="https://hobglobin.com"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#121416" stroke="#31353a"/><text x="16" y="24" text-anchor="middle" font-family="'Libre Franklin',sans-serif" font-size="24" font-weight="600" fill="#E85D2A">H</text></svg>Hobglobin <span>Research demo</span></a>
+    <h1>Forest change plot check</h1>
+    <p id="lead">A multispectral vision-language model looks at each plot at the end of 2020 and again in 2025, using Sentinel-2 optical and Sentinel-1 radar images, and flags plots whose forest share fell or grew.</p>
+    <p class="note">Research prototype. Answers are screening aids, not determinations. Each verdict is checked against public forest maps below it.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap work">
+    <aside class="side" aria-label="Plots">
+      <div class="filters" id="filters"></div>
+      <div id="list" role="list"></div>
+    </aside>
+    <section class="detail" id="detail" aria-live="polite">
+      <p>Loading plots…</p>
+    </section>
+  </div>
+</main>
+
+<section class="band" id="batch" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 id="batch-title">How the flags compare with mapped forest change</h2>
+    <p class="meta" id="batch-def"></p>
+    <div class="score" id="score"></div>
+    <div class="scroll"><table class="stack" id="tbl"><thead></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>How it works and where it falls short</h2>
+    <div class="cols">
+      <div>
+        <h3>What happens to each plot</h3>
+        <ul>
+          <li>A 2.56 km square around the plot is cut from Sentinel-2 Level-1C (13 bands) and Sentinel-1 radar (VV, VH), for a window around the 31 December 2020 cut-off and for the same season in 2025.</li>
+          <li>Up to 6 optical scenes are masked with ESA's own scene classification (cloud, shadow, cirrus), and each pixel keeps a low-blue clear observation to cut haze; radar is a median of up to 4 scenes.</li>
+          <li>Frozen DOFA features (49 tokens) go into a fine-tuned SmolLM2-1.7B, which answers presence, dominant-class and forest-share questions, and writes a caption.</li>
+          <li>A plot is flagged for loss when the model's expected forest share falls by at least <span id="pp">10</span> percentage points, and for gain when it rises by as much.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Limits</h3>
+        <ul>
+          <li>The model reads one date at a time; the flag compares two separate answers, so errors on either date add up.</li>
+          <li>It was trained on 2016–17 imagery and scored about 0.76 micro F1 on the DFC2020 land-cover benchmark: good for triage, not for decisions.</li>
+          <li>Haze and thin cloud still get through in some scenes, especially West Africa's dry season; each plot shows its image quality.</li>
+          <li>Mapped loss is not the same as deforestation: Hansen also records plantation harvests that regrow, common in Sumatran pulpwood estates, and the model sees the regrown trees as forest. Its record also ends in 2024, so 2025 clearing counts as no mapped loss.</li>
+          <li>Radar here is terrain-flattened backscatter converted approximately to the training data's convention.</li>
+          <li>Gain is checked only against a proxy: plots cleared in 2018–2020 that were still open in 2020. Gain is often a plantation or fallow growing back, not natural forest.</li>
+          <li>The 36 plots were chosen from public maps to include clear loss, likely regrowth, stable forest and farmland; they are not a random sample.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Data and credits</h3>
+        <ul>
+          <li>Copernicus Sentinel-2 data via Google Cloud public datasets and the Earth Search catalogue; Sentinel-1 RTC via Microsoft Planetary Computer.</li>
+          <li>ESA WorldCover 2020 v100 (CC-BY-4.0): © ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium.</li>
+          <li>Hansen/UMD/Google/USGS/NASA Global Forest Change 2000–2024 v1.12 (CC-BY-4.0).</li>
+          <li>Model: DOFA (CC-BY-4.0) and SmolVLM2 (Apache-2.0); trained on SEN12MS. Research use only.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap">Hobglobin · <a href="https://hobglobin.com">hobglobin.com</a> · EO-VLM research demo, for research and educational use only</div></footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = v => Math.round(100 * v) + '%';
+const span = d => d.length ? `${d.length} scene${d.length>1?'s':''}, ${[...d].sort()[0]} to ${[...d].sort().at(-1)}` : 'none';
+const quality = per => per.aot > 0.3 ? 'hazy' : per.clear < 0.8 ? 'partly cloudy' : 'clear';
+const FLAG = {possible_loss:['Possible forest loss','loss'], possible_gain:['Possible forest gain','gain'], no_change:['No clear change','ok'], no_forest_2020:['Little forest in 2020','nf']};
+const VIEWS = [['tc','True colour'],['fc','False colour'],['sar','Radar'],['ref','Reference map']];
+const BINS = ['under 5%','5–10%','10–25%','25–50%','50–75%','over 75%'];
+const CLASSES = ['Forest','Shrubland','Grassland','Wetland','Cropland','Built-up','Barren land','Water'];
+const REF_THR = 0.05;
+let D = [], sel = null, view = 'tc', filt = 'all', sortKey = 'id', sortDir = 1, asked = 'Forest';
+
+const refLoss = p => p.reference.hansen_loss_2021_2024 >= REF_THR;
+const flagged = p => p.flag === 'possible_loss';
+const gained = p => p.flag === 'possible_gain';
+const regrowRef = p => p.reference.hansen_loss_2018_2020 >= 0.15 && p.reference.wc2020_forest <= 0.6 && p.reference.hansen_loss_2021_2024 < REF_THR;
+
+function refText(p){
+  if(refLoss(p)) return flagged(p) ? 'Mapped loss after 2020, and the model flags loss: they agree.' : '<b>Mapped loss after 2020, but the model does not flag loss.</b>';
+  if(regrowRef(p)) return gained(p) ? 'Cleared just before the cut-off and open in 2020, so regrowth is likely; the model flags gain.' : '<b>Cleared just before the cut-off and open in 2020, so regrowth is likely, but the model does not flag gain.</b>';
+  return flagged(p) ? '<b>No mapped loss after 2020, but the model flags loss.</b> Clearing in 2025 is after the Hansen record.' : gained(p) ? 'No public map of gain since 2020 to check this against; compare the images.' : 'No mapped change, and the model flags none: they agree.';
+}
+function filters(){
+  const opts = [['all','All plots'],['flag','Loss flagged'],['gain','Gain flagged'],['west_africa',"Côte d'Ivoire / Ghana"],['sumatra','Sumatra']];
+  $('#filters').innerHTML = opts.map(([k,l]) => `<button class="f" id="f-${k}" aria-pressed="${k===filt}" data-f="${k}">${l}</button>`).join('');
+}
+function shown(){
+  return D.filter(p => filt==='all' || (filt==='flag' ? flagged(p) : filt==='gain' ? gained(p) : p.region===filt));
+}
+function list(){
+  $('#list').innerHTML = shown().map(p => {
+    const [t,c] = FLAG[p.flag];
+    return `<button class="row" role="listitem" data-id="${esc(p.id)}" aria-current="${sel&&p.id===sel.id}"><span class="top"><b>${esc(p.id)}</b><span class="pill ${c}">${t}</span></span><small>${esc(p.region_name)} · forest ${esc(p.before.forest_pct_label)} → ${esc(p.after.forest_pct_label)} · mapped loss ${pct(p.reference.hansen_loss_2021_2024)}</small></button>`;
+  }).join('') || '<p class="meta">No plots match.</p>';
+}
+function dist(per){
+  const d = per.forest_pct_dist, m = Math.max(...d);
+  return `<div class="dist">${d.map((v,i)=>`<div class="${v===m?'top':''}"><span>${BINS[i]}</span><i style="width:${Math.max(2,100*v)}%"></i><span>${pct(v)}</span></div>`).join('')}</div>`;
+}
+function answer(){
+  const b = sel.before.presence[asked], a = sel.after.presence[asked];
+  const yn = v => v>=0.5 ? `<b>Yes</b> (${pct(v)})` : `<b>No</b> (${pct(1-v)})`;
+  $('#ans').innerHTML = `Is there any ${esc(asked.toLowerCase())} in this image? End of 2020: ${yn(b)} · 2025: ${yn(a)}`;
+}
+function detail(){
+  const p = sel; if(!p) return;
+  const [t,c] = FLAG[p.flag];
+  const r = p.reference;
+  const img = per => view==='ref' ? `img/${p.id}_ref.png` : `img/${p.id}_${per}_${view}.png`;
+  const capB = view==='ref' ? '<b>ESA WorldCover 2020</b> with Hansen clearing' : `<b>End of 2020</b> · ${esc(span(p.before.s2_dates))} · ${quality(p.before)}`;
+  const capA = view==='ref' ? 'Same map; the model never sees it' : `<b>2025</b> · ${esc(span(p.after.s2_dates))} · ${quality(p.after)}`;
+  $('#detail').innerHTML = `
+    <div class="vhead"><h2>${esc(p.id)}</h2><span class="pill ${c}">${t}</span><span class="meta">${esc(p.region_name)} · ${p.lat.toFixed(3)}, ${p.lon.toFixed(3)}</span></div>
+    <div class="views">${VIEWS.map(([k,l])=>`<button class="f" id="v-${k}" data-v="${k}" aria-pressed="${k===view}">${l}</button>`).join('')}</div>
+    <div class="pair">
+      <figure><img src="${img('before')}" alt="${esc(p.id)} end of 2020, ${view}"><figcaption>${capB}</figcaption></figure>
+      <figure><img src="${view==='ref' ? `img/${p.id}_after_tc.png` : img('after')}" alt="${esc(p.id)} 2025"><figcaption>${view==='ref' ? '<b>2025</b>, true colour for comparison' : capA}</figcaption></figure>
+    </div>
+    ${view==='ref' ? `<div class="legend">${[['Tree cover','#006400'],['Shrub','#ffbb22'],['Grass','#ffff4c'],['Cropland','#f096ff'],['Built-up','#fa0000'],['Bare','#b4b4b4'],['Water','#0064c8'],['Wetland','#0096a0'],['Cleared 2018–20','#6e46dc'],['Cleared 2021–24','#e61e3c']].map(([l,col])=>`<span style="--c:${col}">${l}</span>`).join('')}</div>` : ''}
+    <div class="verdict">
+      <p>${esc(p.explanation)}</p>
+      <div class="grid2">
+        <div><h3>Forest share, end of 2020</h3>${dist(p.before)}</div>
+        <div><h3>Forest share, 2025</h3>${dist(p.after)}</div>
+      </div>
+      <div class="ref">
+        <h3>Check against public maps</h3>
+        <p>WorldCover 2020 tree cover: <b>${pct(r.wc2020_forest)}</b> of the plot. Hansen/UMD clearing in 2018–2020: <b>${pct(r.hansen_loss_2018_2020)}</b>; in 2021–2024: <b>${pct(r.hansen_loss_2021_2024)}</b>.</p>
+        <p>${refText(p)}</p>
+      </div>
+      <div class="ref">
+        <h3>Ask a follow-up</h3>
+        <div class="ask">${CLASSES.map(k=>`<button class="f" id="q-${k.replace(/\W/g,'')}" data-q="${esc(k)}" aria-pressed="${k===asked}">${esc(k)}</button>`).join('')}</div>
+        <p class="ans" id="ans"></p>
+      </div>
+      <div class="ref">
+        <h3>What the model wrote</h3>
+        <blockquote><b>End of 2020:</b> ${esc(p.before.caption)}</blockquote>
+        <blockquote><b>2025:</b> ${esc(p.after.caption)}</blockquote>
+        <p class="meta">Radar: ${esc(span(p.before.s1_dates))} and ${esc(span(p.after.s1_dates))}. Optical image quality: ${quality(p.before)} (2020), ${quality(p.after)} (2025).</p>
+      </div>
+    </div>`;
+  answer();
+}
+function pick(id, push=true){
+  sel = D.find(p => p.id===id) || shown()[0] || D[0];
+  if(push && sel) history.replaceState(null,'','#'+sel.id);
+  list(); detail();
+}
+function batch(){
+  const n = f => D.filter(f).length;
+  const L = D.filter(refLoss), R = D.filter(regrowRef), O = D.filter(p=>!refLoss(p)&&!regrowRef(p));
+  $('#batch-title').textContent = `${n(p=>refLoss(p)&&flagged(p))} of ${L.length} plots with mapped loss were flagged for loss; ${n(p=>regrowRef(p)&&gained(p))} of ${R.length} likely regrowth plots were flagged for gain`;
+  $('#batch-def').textContent = `Mapped loss: Hansen/UMD shows at least ${pct(REF_THR)} of the plot cleared in 2021–2024. Likely regrowth: at least 15% cleared in 2018–2020, at most 60% tree cover in 2020 and no loss since; there is no public map of forest gain since 2020, so this is a proxy. ${D.length} plots in total.`;
+  const cards = [
+    ['hit', L.filter(flagged).length, 'Mapped loss, flagged for loss'],
+    ['miss', L.length - L.filter(flagged).length, 'Mapped loss, missed'],
+    ['hit', R.filter(gained).length, 'Likely regrowth, flagged for gain'],
+    ['miss', O.filter(p=>flagged(p)||gained(p)).length, `Of ${O.length} other plots, flagged anyway`]];
+  $('#score').innerHTML = cards.map(([c,v,l])=>`<div class="${c}"><b>${v}</b><span>${l}</span></div>`).join('');
+  const agree = p => refLoss(p) ? flagged(p) : regrowRef(p) ? gained(p) : !(flagged(p)||gained(p));
+  const cols = [['id','Plot',p=>p.id],['region','Region',p=>p.region_name],['flag','Model verdict',p=>FLAG[p.flag][0]],
+    ['fb','Forest 2020 → 2025 (model)',p=>p.before.forest_pct_label+' → '+p.after.forest_pct_label],
+    ['wc','Tree cover 2020',p=>pct(p.reference.wc2020_forest)],['hb','Cleared 2018–20',p=>pct(p.reference.hansen_loss_2018_2020)],
+    ['hl','Cleared 2021–24',p=>pct(p.reference.hansen_loss_2021_2024)],['ag','Agrees',p=>agree(p)?'Yes':'No']];
+  const val = {id:p=>p.id,region:p=>p.region,flag:p=>p.flag,fb:p=>-p.forest_drop,wc:p=>p.reference.wc2020_forest,hb:p=>p.reference.hansen_loss_2018_2020,hl:p=>p.reference.hansen_loss_2021_2024,ag:p=>agree(p)?1:0};
+  const rows = [...D].sort((a,b)=>{const x=val[sortKey](a),y=val[sortKey](b);return (x>y?1:x<y?-1:0)*sortDir;});
+  $('#tbl thead').innerHTML = `<tr>${cols.map(([k,l])=>`<th><button id="s-${k}" data-s="${k}">${l}${k===sortKey?(sortDir>0?' ↑':' ↓'):''}</button></th>`).join('')}</tr>`;
+  $('#tbl tbody').innerHTML = rows.map(p=>`<tr class="click" data-id="${esc(p.id)}">${cols.map(([k,l,f])=>`<td class="${['wc','hb','hl'].includes(k)?'n':''}">${esc(f(p))}</td>`).join('')}</tr>`).join('');
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,tr.click'); if(!t) return;
+  if(t.dataset.f){ filt = t.dataset.f; filters(); list(); }
+  else if(t.dataset.v){ view = t.dataset.v; detail(); }
+  else if(t.dataset.q){ asked = t.dataset.q; document.querySelectorAll('[data-q]').forEach(b=>b.setAttribute('aria-pressed', b.dataset.q===asked)); answer(); }
+  else if(t.dataset.s){ sortDir = t.dataset.s===sortKey ? -sortDir : 1; sortKey = t.dataset.s; batch(); }
+  else if(t.dataset.id){ pick(t.dataset.id); if(t.tagName==='TR') $('#detail').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+});
+addEventListener('hashchange', () => pick(location.hash.slice(1), false));
+addEventListener('claude:export', e => e.detail.setRows('#tbl', D.map(p => ({Plot:p.id, Region:p.region_name, Verdict:FLAG[p.flag][0], 'Forest 2020':p.before.forest_pct_label, 'Forest 2025':p.after.forest_pct_label, 'WorldCover 2020 tree cover':pct(p.reference.wc2020_forest), 'Cleared 2018-20':pct(p.reference.hansen_loss_2018_2020), 'Cleared 2021-24':pct(p.reference.hansen_loss_2021_2024), Explanation:p.explanation}))));
+fetch('data.json').then(r => r.json()).then(j => {
+  D = j.plots; $('#pp').textContent = Math.round(100 * j.loss_flag_pp);
+  filters(); batch(); pick(location.hash.slice(1) || (D.find(p=>p.id==='su-lo-17') || D.find(flagged) || D[0]).id);
+}).catch(() => { $('#detail').innerHTML = '<p>Could not load the plot data.</p>'; });
+}
+</script>
+</body>
+</html>
