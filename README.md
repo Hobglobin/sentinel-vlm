@@ -1,4 +1,4 @@
-# EO-VLM: a multispectral vision-language model for Sentinel-1/2 land cover
+# Sentinel-VLM: a multispectral vision-language model for Sentinel-1/2 land cover
 
 A small language model that answers questions about Sentinel-1 radar and Sentinel-2 multispectral images. Frozen [DOFA](https://github.com/zhu-xlab/DOFA) features from all 15 bands are projected into [SmolLM2-1.7B](https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct) (the text tower of SmolVLM2-2.2B), trained on SEN12MS and evaluated on the high-resolution labels of DFC2020.
 
@@ -12,9 +12,9 @@ DFC2020 **test** set (5,128 scenes, high-resolution labels, 8 classes). Checkpoi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | B1: linear probe on DOFA features | MODIS 500 m | 0.570 | 0.441 | 0.261 | 1.9% | 0.747 | 0.525 |
 | B1: linear probe on DOFA features | WorldCover 10 m | 0.740 | 0.578 | 0.395 | 10.3% | 0.738 | 0.480 |
-| Run 1: EO-VLM | MODIS 500 m | 0.707 | 0.572 | 0.328 | 5.9% | 0.750 | 0.545 |
-| Run 2: EO-VLM | MODIS, savanna unlabelled | 0.659 | 0.529 | 0.273 | 5.9% | **0.757** | **0.556** |
-| **Run 3: EO-VLM (released)** | **WorldCover 10 m** | **0.762** | **0.647** | **0.439** | 12.9% | 0.733 | 0.523 |
+| Run 1: Sentinel-VLM | MODIS 500 m | 0.707 | 0.572 | 0.328 | 5.9% | 0.750 | 0.545 |
+| Run 2: Sentinel-VLM | MODIS, savanna unlabelled | 0.659 | 0.529 | 0.273 | 5.9% | **0.757** | **0.556** |
+| **Run 3: Sentinel-VLM (released)** | **WorldCover 10 m** | **0.762** | **0.647** | **0.439** | 12.9% | 0.733 | 0.523 |
 
 Zero-shot SmolVLM2 on a true-colour composite scored 0.091 micro F1 on validation. On question wordings held out from training, run 3 scored 0.758 micro F1 on test.
 
